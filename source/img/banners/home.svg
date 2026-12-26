@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1438"/>
+      <stop offset="0.45" stop-color="#1e3a8f"/>
+      <stop offset="0.8" stop-color="#4d7fe0"/>
+      <stop offset="1" stop-color="#8ac9ff"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8fd8ff" stop-opacity="0.62"/>
+      <stop offset="0.55" stop-color="#6bb8ff" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#6bb8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffb2d2" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#ff9fc6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ff9fc6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lensGlass" cx="38%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#c6e7ff" stop-opacity="0.5"/>
+      <stop offset="0.45" stop-color="#6ea8ff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#1a2a72" stop-opacity="0.35"/>
+    </radialGradient>
+    <linearGradient id="waveA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bcdcff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#7fb2ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="42%" r="75%">
+      <stop offset="0.55" stop-color="#060b24" stop-opacity="0"/>
+      <stop offset="1" stop-color="#060b24" stop-opacity="0.5"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+
+  <!-- 柔光 -->
+  <circle cx="1500" cy="250" r="560" fill="url(#glowCyan)"/>
+  <circle cx="1790" cy="910" r="470" fill="url(#glowPink)"/>
+  <circle cx="160" cy="900" r="430" fill="url(#glowCyan)" opacity="0.55"/>
+
+  <!-- 散景 -->
+  <g fill="#ffffff">
+    <circle cx="1180" cy="170" r="14" opacity="0.22"/>
+    <circle cx="1270" cy="120" r="7" opacity="0.3"/>
+    <circle cx="1330" cy="760" r="26" opacity="0.08"/>
+    <circle cx="1240" cy="880" r="10" opacity="0.16"/>
+    <circle cx="1810" cy="200" r="34" opacity="0.1"/>
+    <circle cx="1700" cy="120" r="12" opacity="0.2"/>
+    <circle cx="250" cy="210" r="20" opacity="0.08"/>
+    <circle cx="360" cy="300" r="8" opacity="0.2"/>
+    <circle cx="140" cy="420" r="30" opacity="0.07"/>
+    <circle cx="700" cy="150" r="9" opacity="0.18"/>
+    <circle cx="470" cy="830" r="36" opacity="0.06"/>
+    <circle cx="1010" cy="900" r="18" opacity="0.09"/>
+  </g>
+
+  <!-- 星点 -->
+  <g fill="#ffffff">
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(235,170) scale(0.9)" opacity="0.8"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(430,110) scale(0.55)" opacity="0.55"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(760,250) scale(0.7)" opacity="0.65"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(1100,310) scale(0.6)" opacity="0.55"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(1460,170) scale(1)" opacity="0.85"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(1730,180) scale(0.7)" opacity="0.6"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(880,120) scale(0.45)" opacity="0.5"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(1210,420) scale(0.5)" opacity="0.5"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(330,620) scale(0.5)" opacity="0.4"/>
+    <g opacity="0.55">
+      <circle cx="180" cy="280" r="2.6"/><circle cx="290" cy="130" r="2"/><circle cx="520" cy="210" r="2.4"/>
+      <circle cx="610" cy="90" r="1.8"/><circle cx="840" cy="190" r="2"/><circle cx="980" cy="110" r="2.6"/>
+      <circle cx="1040" cy="230" r="1.8"/><circle cx="1300" cy="90" r="2.2"/><circle cx="1380" cy="240" r="1.8"/>
+      <circle cx="1640" cy="90" r="2.4"/><circle cx="1850" cy="120" r="2"/><circle cx="1880" cy="330" r="2.2"/>
+      <circle cx="70" cy="640" r="2"/><circle cx="560" cy="380" r="1.8"/><circle cx="1150" cy="560" r="1.8"/>
+    </g>
+  </g>
+
+  <!-- 镜头光圈线稿 -->
+  <g transform="translate(1585,520)" fill="none" stroke="#ffffff" stroke-linecap="round">
+    <circle r="335" stroke-opacity="0.16" stroke-width="2.5"/>
+    <circle r="270" stroke-opacity="0.11" stroke-width="2"/>
+    <circle r="196" stroke-opacity="0.2" stroke-width="3"/>
+    <circle r="94" fill="url(#lensGlass)" stroke-opacity="0.22" stroke-width="2.5"/>
+    <g stroke-opacity="0.16" stroke-width="2.5">
+      <path d="M196 0H335"/><path d="M138.6 138.6L236.9 236.9"/><path d="M0 196V335"/>
+      <path d="M-138.6 138.6L-236.9 236.9"/><path d="M-196 0H-335"/><path d="M-138.6 -138.6L-236.9 -236.9"/>
+      <path d="M0 -196V-335"/><path d="M138.6 -138.6L236.9 -236.9"/>
+    </g>
+    <g stroke-opacity="0.2" stroke-width="2.5">
+      <path d="M72 -18 Q20 -16 -6 18" />
+      <path d="M-64 -36 Q-78 15 -38 54" />
+    </g>
+    <circle cx="-34" cy="-38" r="12" fill="#ffffff" fill-opacity="0.28" stroke="none"/>
+    <circle cx="30" cy="32" r="6" fill="#ffd2e6" fill-opacity="0.5" stroke="none"/>
+  </g>
+
+  <!-- 取景框角标 -->
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round">
+    <path d="M84 150V96Q84 84 96 84H150"/>
+    <path d="M1770 84H1824Q1836 84 1836 96V150"/>
+    <path d="M84 930V984Q84 996 96 996H150"/>
+    <path d="M1770 996H1824Q1836 996 1836 984V930"/>
+  </g>
+
+  <!-- 底部云浪 -->
+  <path d="M0 880 C 230 800 430 900 690 850 C 930 805 1120 760 1420 830 C 1660 885 1800 880 1920 810 L1920 1080 L0 1080 Z" fill="url(#waveA)"/>
+  <path d="M0 950 C 260 900 500 975 800 930 C 1090 888 1310 855 1600 930 C 1780 975 1860 960 1920 925 L1920 1080 L0 1080 Z" fill="url(#waveB)"/>
+
+  <rect width="1920" height="1080" fill="url(#vignette)"/>
+</svg>

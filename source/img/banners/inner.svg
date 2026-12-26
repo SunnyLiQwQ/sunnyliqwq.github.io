@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1a4a"/>
+      <stop offset="0.5" stop-color="#2a49ab"/>
+      <stop offset="1" stop-color="#5f95e8"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8fd8ff" stop-opacity="0.6"/>
+      <stop offset="0.55" stop-color="#6bb8ff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#6bb8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffb2d2" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#ff9fc6" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ff9fc6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe6ff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8bb8ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="600" fill="url(#sky)"/>
+  <circle cx="1520" cy="120" r="470" fill="url(#glowCyan)"/>
+  <circle cx="1790" cy="560" r="360" fill="url(#glowPink)"/>
+  <circle cx="140" cy="540" r="340" fill="url(#glowCyan)" opacity="0.5"/>
+
+  <!-- 散景 -->
+  <g fill="#ffffff">
+    <circle cx="1260" cy="120" r="12" opacity="0.22"/>
+    <circle cx="1360" cy="210" r="8" opacity="0.26"/>
+    <circle cx="1700" cy="120" r="26" opacity="0.1"/>
+    <circle cx="180" cy="140" r="18" opacity="0.08"/>
+    <circle cx="330" cy="220" r="7" opacity="0.2"/>
+    <circle cx="860" cy="110" r="8" opacity="0.16"/>
+    <circle cx="1100" cy="420" r="24" opacity="0.07"/>
+    <circle cx="420" cy="440" r="30" opacity="0.06"/>
+  </g>
+
+  <!-- 星点 -->
+  <g fill="#ffffff">
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(210,140) scale(0.8)" opacity="0.8"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(520,90) scale(0.55)" opacity="0.6"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(940,150) scale(0.7)" opacity="0.65"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(1470,110) scale(0.9)" opacity="0.8"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(1780,140) scale(0.6)" opacity="0.55"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(680,170) scale(0.45)" opacity="0.5"/>
+    <g opacity="0.55">
+      <circle cx="120" cy="250" r="2.4"/><circle cx="280" cy="90" r="2"/><circle cx="420" cy="160" r="2.2"/>
+      <circle cx="600" cy="60" r="1.8"/><circle cx="760" cy="220" r="2"/><circle cx="1020" cy="80" r="2.4"/>
+      <circle cx="1180" cy="190" r="1.8"/><circle cx="1560" cy="60" r="2.2"/><circle cx="1860" cy="240" r="2"/>
+      <circle cx="80" cy="470" r="1.8"/><circle cx="1310" cy="330" r="1.8"/>
+    </g>
+  </g>
+
+  <!-- 右侧镜头线稿 -->
+  <g transform="translate(1680,300)" fill="none" stroke="#ffffff" stroke-linecap="round">
+    <circle r="300" stroke-opacity="0.13" stroke-width="2.5"/>
+    <circle r="190" stroke-opacity="0.16" stroke-width="3"/>
+    <circle r="86" stroke-opacity="0.2" stroke-width="2.5"/>
+    <g stroke-opacity="0.13" stroke-width="2.5">
+      <path d="M190 0H300"/><path d="M134.4 134.4L212.1 212.1"/><path d="M0 190V300"/>
+      <path d="M-134.4 134.4L-212.1 212.1"/><path d="M-190 0H-300"/><path d="M-134.4 -134.4L-212.1 -212.1"/>
+      <path d="M0 -190V-300"/><path d="M134.4 -134.4L212.1 -212.1"/>
+    </g>
+  </g>
+
+  <!-- 云浪 -->
+  <path d="M0 500 C 240 440 470 520 760 480 C 1040 442 1250 410 1520 470 C 1730 515 1840 500 1920 450 L1920 600 L0 600 Z" fill="url(#wave)"/>
+  <path d="M0 548 C 280 500 520 560 820 525 C 1110 490 1350 470 1640 530 C 1800 562 1880 548 1920 525 L1920 600 L0 600 Z" fill="url(#wave2)"/>
+</svg>

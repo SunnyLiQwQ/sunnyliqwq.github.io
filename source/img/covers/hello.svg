@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#1d2f87"/>
+      <stop offset="0.48" stop-color="#4f7ee0"/>
+      <stop offset="1" stop-color="#a8dcff"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.42" stop-color="#fff3d6"/>
+      <stop offset="0.75" stop-color="#ffd9d0" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffc7d9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffe6ee" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ffe6ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cloudA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#d6e9ff" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="cloudB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#cfe3ff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="hills" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f4db4" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#1a2c76" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="plane" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#cfe4ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#sky)"/>
+
+  <!-- 太阳与光晕 -->
+  <circle cx="905" cy="250" r="270" fill="url(#halo)"/>
+  <circle cx="905" cy="250" r="118" fill="url(#sun)"/>
+  <circle cx="905" cy="250" r="78" fill="#fffaf0" opacity="0.92"/>
+  <g fill="none" stroke="#ffffff" stroke-linecap="round">
+    <circle cx="905" cy="250" r="158" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="3 14"/>
+    <circle cx="905" cy="250" r="204" stroke-opacity="0.12" stroke-width="1.5"/>
+  </g>
+
+  <!-- 星点 -->
+  <g fill="#ffffff">
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(150,120) scale(0.8)" opacity="0.85"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(310,210) scale(0.48)" opacity="0.6"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(600,110) scale(0.62)" opacity="0.7"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(720,300) scale(0.5)" opacity="0.6"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(1080,420) scale(0.7)" opacity="0.8"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(1120,120) scale(0.5)" opacity="0.6"/>
+    <g opacity="0.7">
+      <circle cx="90" cy="240" r="2.2"/><circle cx="230" cy="90" r="2.8"/><circle cx="400" cy="140" r="2"/>
+      <circle cx="510" cy="210" r="1.8"/><circle cx="680" cy="180" r="2.4"/><circle cx="1010" cy="90" r="2.6"/>
+      <circle cx="1140" cy="230" r="2"/><circle cx="1060" cy="310" r="1.8"/><circle cx="780" cy="80" r="2"/>
+    </g>
+  </g>
+
+  <!-- 远处云朵 -->
+  <g fill="url(#cloudB)">
+    <ellipse cx="240" cy="370" rx="190" ry="34"/>
+    <ellipse cx="380" cy="352" rx="120" ry="30"/>
+    <ellipse cx="930" cy="380" rx="230" ry="34"/>
+    <ellipse cx="1090" cy="398" rx="160" ry="28"/>
+  </g>
+
+  <!-- 纸飞机航迹 -->
+  <path d="M-30 520 C 180 520 300 470 430 410 C 540 360 630 330 742 286" fill="none" stroke="url(#trail)" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12"/>
+
+  <!-- 纸飞机 -->
+  <g transform="translate(742,286) rotate(-22)">
+    <polygon points="0,0 118,-44 66,26" fill="url(#plane)"/>
+    <polygon points="0,0 66,26 52,64" fill="#a9c8ff"/>
+    <polygon points="0,0 66,26 118,-44" fill="#ffffff"/>
+    <polygon points="66,26 52,64 80,34" fill="#7fa4f0"/>
+    <polygon points="0,0 66,26 80,34" fill="#dbe9ff" opacity="0.65"/>
+  </g>
+
+  <!-- 远山 -->
+  <path d="M0 560 C 140 520 250 545 380 560 C 520 575 600 545 740 520 C 880 495 990 528 1120 548 C 1160 554 1190 552 1200 550 L1200 675 L0 675 Z" fill="url(#hills)" opacity="0.82"/>
+  <path d="M0 600 C 160 575 300 605 470 600 C 650 595 780 565 950 585 C 1080 600 1160 594 1200 588 L1200 675 L0 675 Z" fill="#16255f" opacity="0.7"/>
+
+  <!-- 前景云 -->
+  <g fill="url(#cloudA)">
+    <ellipse cx="180" cy="600" rx="230" ry="42"/>
+    <ellipse cx="360" cy="586" rx="140" ry="34"/>
+    <ellipse cx="890" cy="614" rx="250" ry="38"/>
+    <ellipse cx="1090" cy="602" rx="160" ry="30"/>
+  </g>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141f58"/>
+      <stop offset="0.55" stop-color="#2f4cb4"/>
+      <stop offset="1" stop-color="#6b9af0"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8fd8ff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#8fd8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffb2d2" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ffb2d2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131e52" stop-opacity="0.86"/>
+      <stop offset="1" stop-color="#0d1640" stop-opacity="0.74"/>
+    </linearGradient>
+    <linearGradient id="barBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7fb8ff"/><stop offset="1" stop-color="#b8dcff"/>
+    </linearGradient>
+    <linearGradient id="barPink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9fc6"/><stop offset="1" stop-color="#ffc7dc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1050" cy="120" r="360" fill="url(#glowA)"/>
+  <circle cx="120" cy="620" r="340" fill="url(#glowB)" opacity="0.75"/>
+
+  <!-- 点阵 -->
+  <g fill="#ffffff" opacity="0.13">
+    <g>
+      <circle cx="70" cy="70" r="2.5"/><circle cx="130" cy="70" r="2.5"/><circle cx="190" cy="70" r="2.5"/><circle cx="250" cy="70" r="2.5"/><circle cx="310" cy="70" r="2.5"/><circle cx="370" cy="70" r="2.5"/>
+      <circle cx="70" cy="130" r="2.5"/><circle cx="130" cy="130" r="2.5"/><circle cx="190" cy="130" r="2.5"/><circle cx="250" cy="130" r="2.5"/><circle cx="310" cy="130" r="2.5"/><circle cx="370" cy="130" r="2.5"/>
+      <circle cx="70" cy="190" r="2.5"/><circle cx="130" cy="190" r="2.5"/><circle cx="190" cy="190" r="2.5"/><circle cx="250" cy="190" r="2.5"/><circle cx="310" cy="190" r="2.5"/><circle cx="370" cy="190" r="2.5"/>
+    </g>
+  </g>
+
+  <!-- 星点 -->
+  <g fill="#ffffff">
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(1060,130) scale(0.85)" opacity="0.8"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(1120,520) scale(0.6)" opacity="0.65"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(100,580) scale(0.55)" opacity="0.6"/>
+    <g opacity="0.6">
+      <circle cx="90" cy="290" r="2.2"/><circle cx="180" cy="470" r="1.8"/><circle cx="1010" cy="570" r="2.4"/>
+      <circle cx="1140" cy="300" r="2"/><circle cx="980" cy="230" r="1.8"/><circle cx="60" cy="500" r="1.8"/>
+    </g>
+  </g>
+
+  <!-- 装饰大括号 -->
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 230 Q96 230 96 254 V304 Q96 322 72 328 Q96 334 96 352 V402 Q96 426 120 426"/>
+    <path d="M1080 250 Q1104 250 1104 274 V320 Q1104 338 1128 344 Q1104 350 1104 368 V414 Q1104 438 1080 438"/>
+  </g>
+
+  <!-- 代码窗口 -->
+  <g>
+    <rect x="206" y="122" width="788" height="448" rx="30" fill="#0b1236" opacity="0.35"/>
+    <rect x="220" y="110" width="788" height="448" rx="28" fill="url(#win)" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+    <path d="M248 110 H980 Q1008 110 1008 138 V182 H220 V138 Q220 110 248 110 Z" fill="#ffffff" fill-opacity="0.08"/>
+    <circle cx="266" cy="146" r="9" fill="#ff9fc6"/>
+    <circle cx="298" cy="146" r="9" fill="#ffd58f"/>
+    <circle cx="330" cy="146" r="9" fill="#8fe3d8"/>
+    <rect x="700" y="136" width="250" height="20" rx="10" fill="#ffffff" fill-opacity="0.1"/>
+    <text x="890" y="151" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="14" fill="#b8d4ff" opacity="0.85">hello-world.md</text>
+
+    <!-- 行号 -->
+    <g font-family="Consolas, Menlo, monospace" font-size="23" fill="#8ba9ea" opacity="0.6" text-anchor="end">
+      <text x="274" y="248">1</text><text x="274" y="300">2</text><text x="274" y="352">3</text><text x="274" y="404">4</text><text x="274" y="456">5</text><text x="274" y="508">6</text>
+    </g>
+
+    <!-- 代码行 -->
+    <g font-family="Consolas, Menlo, Monaco, monospace" font-size="27" font-weight="600">
+      <text x="304" y="248" fill="#ffd58f">---</text>
+      <text x="304" y="300" fill="#8fe3d8" letter-spacing="0.5">title: <tspan fill="#ffffff">Hello World</tspan></text>
+      <text x="304" y="352" fill="#ff9fc6">date: <tspan fill="#ffd0e1">2026-12-26</tspan></text>
+      <text x="304" y="404" fill="#8fe3d8" letter-spacing="0.5">tags: <tspan fill="#ffffff">[ 启程, 记录 ]</tspan></text>
+      <text x="304" y="456" fill="#ffd58f">---</text>
+      <text x="304" y="508" fill="#b8d4ff">把每一束光，写进字里行间。<tspan fill="#7fb8ff">▌</tspan></text>
+    </g>
+  </g>
+
+  <!-- 浮动小标签 -->
+  <g transform="translate(860,500) rotate(6)">
+    <rect x="0" y="0" width="186" height="58" rx="29" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-opacity="0.3"/>
+    <text x="93" y="37" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="24" font-weight="700" fill="#ffffff">&lt;/&gt; Markdown</text>
+  </g>
+
+  <!-- 底部光带 -->
+  <path d="M0 610 C 220 570 420 640 700 610 C 940 584 1080 590 1200 600 L1200 675 L0 675 Z" fill="#101a4a" opacity="0.45"/>
+</svg>

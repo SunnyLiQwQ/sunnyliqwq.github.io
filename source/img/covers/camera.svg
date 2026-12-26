@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a4bb0"/>
+      <stop offset="0.5" stop-color="#739df2"/>
+      <stop offset="1" stop-color="#ffd3e6"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffb7d4" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffb7d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe8ff"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c7dcff"/>
+      <stop offset="1" stop-color="#a9c6fb"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eff6ff"/>
+      <stop offset="0.5" stop-color="#9dbcf7"/>
+      <stop offset="1" stop-color="#e5efff"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="38%" cy="32%" r="78%">
+      <stop offset="0" stop-color="#6f9cf5"/>
+      <stop offset="0.42" stop-color="#3348ad"/>
+      <stop offset="0.8" stop-color="#1a276e"/>
+      <stop offset="1" stop-color="#111a4f"/>
+    </radialGradient>
+    <radialGradient id="lensShine" cx="36%" cy="30%" r="50%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="strap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7ba3f2"/>
+      <stop offset="1" stop-color="#4f72d6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="950" cy="140" r="360" fill="url(#glowA)"/>
+  <circle cx="140" cy="590" r="340" fill="url(#glowB)"/>
+  <circle cx="1080" cy="560" r="280" fill="url(#glowA)" opacity="0.6"/>
+
+  <!-- 散景 -->
+  <g fill="#ffffff">
+    <circle cx="1010" cy="170" r="20" opacity="0.25"/>
+    <circle cx="1100" cy="250" r="11" opacity="0.3"/>
+    <circle cx="150" cy="150" r="26" opacity="0.18"/>
+    <circle cx="260" cy="100" r="10" opacity="0.28"/>
+    <circle cx="1040" cy="470" r="38" opacity="0.16"/>
+    <circle cx="120" cy="410" r="16" opacity="0.22"/>
+    <circle cx="980" cy="590" r="22" opacity="0.14"/>
+    <circle cx="330" cy="600" r="12" opacity="0.16"/>
+  </g>
+
+  <!-- 星点 -->
+  <g fill="#ffffff">
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(180,230) scale(0.8)" opacity="0.85"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(990,130) scale(0.7)" opacity="0.8"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(1090,420) scale(0.55)" opacity="0.7"/>
+    <path d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12Z" transform="translate(130,520) scale(0.55)" opacity="0.7"/>
+    <g opacity="0.65">
+      <circle cx="110" cy="290" r="2.4"/><circle cx="300" cy="170" r="2"/><circle cx="1040" cy="320" r="2.2"/>
+      <circle cx="1140" cy="180" r="1.8"/><circle cx="960" cy="90" r="2"/><circle cx="220" cy="560" r="2.2"/>
+    </g>
+  </g>
+
+  <!-- 相机挂绳 -->
+  <path d="M452 192 C 360 80 170 140 118 260" fill="none" stroke="url(#strap)" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+  <path d="M742 192 C 860 70 1050 130 1090 250" fill="none" stroke="url(#strap)" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- 相机机身 -->
+  <g>
+    <!-- 顶部军舰部 -->
+    <rect x="505" y="132" width="180" height="96" rx="30" fill="url(#top)"/>
+    <rect x="560" y="152" width="70" height="34" rx="10" fill="#4466cd"/>
+    <rect x="456" y="168" width="70" height="48" rx="16" fill="#a9c6fb"/>
+    <!-- 左侧快门与拨盘 -->
+    <rect x="380" y="152" width="92" height="42" rx="14" fill="#dbe8ff"/>
+    <rect x="404" y="134" width="44" height="26" rx="10" fill="#ff9fc6"/>
+    <!-- 右侧取景器凸起 -->
+    <rect x="792" y="150" width="64" height="54" rx="14" fill="#b7d1ff"/>
+
+    <!-- 机身 -->
+    <rect x="250" y="196" width="700" height="342" rx="62" fill="#1c2f7f" opacity="0.25"/>
+    <rect x="240" y="180" width="700" height="342" rx="62" fill="url(#body)"/>
+    <!-- 顶部高光条 -->
+    <path d="M302 180 H878 Q940 180 940 242 V250 H240 V242 Q240 180 302 180 Z" fill="#f4f9ff" opacity="0.9"/>
+    <!-- 蒙皮条 -->
+    <rect x="240" y="356" width="700" height="102" fill="#b7d0fb" opacity="0.5"/>
+    <!-- 左握柄 -->
+    <rect x="252" y="238" width="92" height="266" rx="40" fill="#eaf2ff" opacity="0.85"/>
+    <g fill="#9db9ef">
+      <circle cx="298" cy="298" r="5"/><circle cx="298" cy="326" r="5"/><circle cx="298" cy="354" r="5"/><circle cx="298" cy="382" r="5"/>
+    </g>
+
+    <!-- 闪光灯 -->
+    <rect x="792" y="230" width="86" height="42" rx="12" fill="#ffffff"/>
+    <rect x="802" y="238" width="66" height="26" rx="8" fill="#fff2c9"/>
+    <rect x="852" y="288" width="28" height="16" rx="8" fill="#ff9fc6"/>
+
+    <!-- 镜头 -->
+    <circle cx="586" cy="352" r="166" fill="#2a3d99" opacity="0.25"/>
+    <circle cx="580" cy="344" r="160" fill="url(#ring)"/>
+    <circle cx="580" cy="344" r="142" fill="#eef5ff"/>
+    <circle cx="580" cy="344" r="128" fill="#89a8ee"/>
+    <circle cx="580" cy="344" r="114" fill="#2d439f"/>
+    <circle cx="580" cy="344" r="102" fill="url(#lens)"/>
+    <circle cx="580" cy="344" r="78" fill="none" stroke="#8fb5ff" stroke-opacity="0.65" stroke-width="3"/>
+    <circle cx="580" cy="344" r="52" fill="none" stroke="#a9c8ff" stroke-opacity="0.35" stroke-width="3"/>
+    <circle cx="580" cy="344" r="26" fill="#18245f" opacity="0.9"/>
+    <!-- 镜片反光 -->
+    <ellipse cx="548" cy="310" rx="48" ry="34" fill="url(#lensShine)" opacity="0.6" transform="rotate(-24 548 310)"/>
+    <circle cx="612" cy="372" r="22" fill="#9edcff" opacity="0.32"/>
+    <circle cx="632" cy="322" r="9" fill="#ffb7d4" opacity="0.8"/>
+    <circle cx="548" cy="386" r="6" fill="#ffffff" opacity="0.6"/>
+  </g>
+
+  <!-- 右下角相机标签 -->
+  <g transform="translate(850,470) rotate(5)">
+    <rect x="0" y="0" width="204" height="58" rx="29" fill="#ffffff" fill-opacity="0.22" stroke="#ffffff" stroke-opacity="0.5"/>
+    <circle cx="34" cy="29" r="10" fill="#ffb7d4"/>
+    <text x="56" y="37" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#ffffff" letter-spacing="2">LIGHT &amp; LIFE</text>
+  </g>
+
+  <!-- 底部波纹 -->
+  <path d="M0 620 C 240 592 420 646 700 618 C 930 595 1080 590 1200 606 L1200 675 L0 675 Z" fill="#2c3fa4" opacity="0.28"/>
+</svg>

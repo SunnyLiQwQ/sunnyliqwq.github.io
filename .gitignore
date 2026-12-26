@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# generated site
+public/
+
+# Hexo cache
+db.json
+
+# logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# local env / deployment
+.env
+.env.*
+.deploy*/
+_multiconfig.yml

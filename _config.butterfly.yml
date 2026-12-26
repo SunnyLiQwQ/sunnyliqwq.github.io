@@ -1,0 +1,401 @@
+# ===========================================
+#  Butterfly 主题配置（Hexo + Butterfly 5.7.3）
+#  只保留本项目用得到的配置；主题全部默认项见
+#  node_modules/hexo-theme-butterfly/_config.yml
+# ===========================================
+
+# ---------- 导航栏 ----------
+nav:
+  logo:
+  display_title: true
+  display_post_title: true
+  fixed: false
+
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  分类: /categories/ || fas fa-folder-open
+  标签: /tags/ || fas fa-tags
+  关于: /about/ || fas fa-heart
+
+# ---------- 代码块 ----------
+code_blocks:
+  theme: ocean
+  macStyle: true
+  height_limit: false
+  word_wrap: false
+  copy: true
+  language: true
+  shrink: false
+  fullpage: false
+
+# ---------- 社交链接 ----------
+social:
+  fas fa-rss: /atom.xml || RSS || '#f08aa8'
+
+# ---------- 头像与图片 ----------
+favicon: /img/favicon.png
+avatar:
+  img: /img/avatar.png
+  effect: false
+
+disable_top_img: false
+default_top_img: /img/banners/inner.svg
+index_img: /img/banners/home.svg
+archive_img: /img/banners/inner.svg
+tag_img: /img/banners/inner.svg
+category_img: /img/banners/inner.svg
+tag_per_img:
+category_per_img:
+footer_img: false
+
+# 页面背景：浅蓝到白的柔和渐变，深色模式下由 Butterfly 自动接管
+background: 'linear-gradient(180deg, #eef5ff 0%, #f7faff 38%, #f4f8ff 100%)'
+
+# 文章封面（首页卡片）
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+  default_cover:
+    - /img/covers/default.svg
+
+# ---------- 首页文章信息 ----------
+post_meta:
+  page:
+    date_type: created
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+  post:
+    position: left
+    date_type: both
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+
+# ---------- 首页 ----------
+index_site_info_top: 40%
+index_top_img_height: 100vh
+subtitle:
+  enable: true
+  effect: true
+  typed_option:
+  source: false
+  sub:
+    - 用镜头和代码，记录每一束光。
+    - 欢迎来到 SunnyLiQwQ 的小站。
+    - 慢慢写，慢慢生活。
+index_layout: 3
+index_post_content:
+  method: 2
+  length: 160
+
+# ---------- 文章页 ----------
+toc:
+  post: true
+  page: false
+  number: true
+  expand: false
+  style_simple: false
+  scroll_percent: true
+post_copyright:
+  enable: true
+  decode: false
+  author_href:
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+reward:
+  enable: false
+  text:
+  QR_code:
+post_edit:
+  enable: false
+  url:
+related_post:
+  enable: true
+  limit: 3
+  date_type: created
+post_pagination: 1
+noticeOutdate:
+  enable: false
+
+# ---------- 页脚 ----------
+footer:
+  nav:
+  owner:
+    enable: true
+    since: 2026
+  copyright:
+    enable: true
+    version: true
+  custom_text: 愿你眼里有光，心中有海。
+
+# ---------- 侧栏 ----------
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  display:
+    archive: true
+    tag: true
+    category: true
+  card_author:
+    enable: true
+    description: 用镜头和代码，记录每一束光。
+    button:
+      enable: false
+      icon: fab fa-github
+      text: Follow Me
+      link:
+  card_announcement:
+    enable: true
+    content: 欢迎来到 SunnyLiQwQ 的小站 ✨ 这里记录技术、生活与光影。内容正在慢慢生长，感谢你的路过。
+  card_recent_post:
+    enable: true
+    limit: 5
+    sort: date
+    sort_order:
+  card_newest_comments:
+    enable: false
+  card_categories:
+    enable: true
+    limit: 8
+    expand: none
+    sort_order:
+  card_tags:
+    enable: true
+    limit: 30
+    color: true
+    custom_colors:
+      - '#5b86e5'
+      - '#7aa8f7'
+      - '#8ab8f5'
+      - '#7c9cf0'
+      - '#6fb5e8'
+      - '#f0a6c0'
+    orderby: random
+    order: 1
+    sort_order:
+  card_archives:
+    enable: true
+    type: monthly
+    format: YYYY年MM月
+    order: -1
+    limit: 8
+    sort_order:
+  card_post_series:
+    enable: false
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+    sort_order:
+    runtime_date: 2026/12/26 20:00:00
+
+# ---------- 右下角按钮 ----------
+rightside_bottom:
+translate:
+  enable: false
+readmode: true
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: false
+rightside_scroll_percent: false
+rightside_item_order:
+  enable: false
+  hide:
+  show:
+rightside_config_animation: true
+
+# ---------- 全局 ----------
+anchor:
+  auto_update: false
+  click_to_scroll: false
+photofigcaption: false
+copy:
+  enable: true
+  copyright:
+    enable: false
+    limit_count: 150
+wordcount:
+  enable: true
+  post_wordcount: true
+  min2read: true
+  total_wordcount: true
+
+# 不蒜子统计默认关闭，保持纯静态、零第三方追踪；想开启把下面三项改成 true
+busuanzi:
+  site_uv: false
+  site_pv: false
+  page_pv: false
+
+math:
+  use:
+  per_page: false
+
+# ---------- 站内搜索 ----------
+search:
+  use: local_search
+  placeholder: 搜索文章…
+  local_search:
+    preload: false
+    top_n_per_article: 1
+    unescape: false
+    pagination:
+      enable: false
+      hitsPerPage: 8
+    CDN:
+
+share:
+  use:
+
+# ---------- 评论 ----------
+# 暂时不开启。以后有了公开仓库，推荐用 Giscus（基于 GitHub Discussions，免费无后端）
+comments:
+  use:
+  text: true
+  lazyload: false
+  count: false
+  card_post_count: false
+giscus:
+  repo:
+  repo_id:
+  category_id:
+  light_theme: light
+  dark_theme: dark
+  js:
+  option:
+
+# ---------- 分析统计 ----------
+baidu_analytics:
+google_analytics:
+cloudflare_analytics:
+microsoft_clarity:
+umami_analytics:
+  enable: false
+google_tag_manager:
+  tag_id:
+
+# ---------- 主题色（取自头像的蓝紫与天蓝） ----------
+theme_color:
+  enable: true
+  main: '#5b86e5'
+  paginator: '#7fb5f0'
+  button_hover: '#f08aa8'
+  text_selection: '#bfe0ff'
+  link_color: '#4f7fe0'
+  meta_color: '#7a8aa8'
+  hr_color: '#cfe0ff'
+  code_foreground: '#e0608a'
+  code_background: 'rgba(91, 134, 229, 0.09)'
+  toc_color: '#5b86e5'
+  blockquote_padding_color: '#5b86e5'
+  blockquote_background_color: '#5b86e5'
+  scrollbar_color: '#8ab4f5'
+  meta_theme_color_light: '#ffffff'
+  meta_theme_color_dark: '#0d0d0d'
+
+category_ui: index
+tag_ui: index
+rounded_corners_ui: true
+text_align_justify: false
+mask:
+  header: true
+  footer: true
+
+preloader:
+  enable: false
+enter_transitions: true
+display_mode: light
+
+beautify:
+  enable: false
+font:
+  global_font_size: 15px
+  code_font_size: 13.5px
+  font_family: "'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif"
+  code_font_family: "Consolas, Menlo, Monaco, 'Cascadia Code', 'PingFang SC', 'Microsoft YaHei', monospace"
+blog_title_font:
+  font_link:
+  font_family: "'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+
+hr_icon:
+  enable: true
+  icon:
+  icon_top:
+
+# ---------- 鼠标 / 背景特效（保持克制，默认只开一点点） ----------
+activate_power_mode:
+  enable: false
+canvas_ribbon:
+  enable: false
+canvas_fluttering_ribbon:
+  enable: false
+canvas_nest:
+  enable: false
+fireworks:
+  enable: false
+click_heart:
+  enable: false
+clickShowText:
+  enable: false
+
+lightbox: medium_zoom
+
+# ---------- 标签插件 ----------
+series:
+  enable: false
+abcjs:
+  enable: false
+mermaid:
+  enable: false
+chartjs:
+  enable: false
+note:
+  style: flat
+  icons: true
+  border_radius: 8
+  light_bg_offset: 0
+
+# ---------- 其他 ----------
+pjax:
+  enable: false
+snackbar:
+  enable: false
+instantpage: true
+lazyload:
+  enable: false
+pwa:
+  enable: false
+Open_Graph_meta:
+  enable: true
+  option:
+    twitter_card: summary_large_image
+structured_data:
+  enable: true
+css_prefix: true
+
+# 在 <head> 注入自定义样式
+inject:
+  head:
+    - <link rel="stylesheet" href="/css/custom.css">
+  bottom:
+
+CDN:
+  internal_provider: local
+  third_party_provider: jsdelivr
+  version: true
+  custom_format:
+  # 本博客实际用到的第三方静态资源全部放在 source/vendor/ 下自托管，
+  # 不依赖 jsDelivr，国内访问更稳，也更不容易出现图标/动画突然失效。
+  option:
+    fontawesome: /vendor/fontawesome/css/all.min.css
+    typed: /vendor/typed/typed.umd.js
+    medium_zoom: /vendor/medium-zoom/medium-zoom.min.js
+    instantpage: /vendor/instantpage/instantpage.js

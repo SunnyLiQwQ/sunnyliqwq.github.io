@@ -1,0 +1,34 @@
+{
+  "name": "sunnyliqwq-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SunnyLiQwQ's personal blog powered by Hexo & Butterfly",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "clean": "hexo clean",
+    "build": "hexo generate",
+    "server": "hexo server",
+    "preview": "hexo server",
+    "new": "hexo new post",
+    "newpage": "hexo new page"
+  },
+  "hexo": {
+    "version": "8.1.2"
+  },
+  "dependencies": {
+    "hexo": "^8.1.2",
+    "hexo-generator-archive": "^2.0.0",
+    "hexo-generator-category": "^2.0.0",
+    "hexo-generator-feed": "^4.0.0",
+    "hexo-generator-index": "^4.0.0",
+    "hexo-generator-searchdb": "^1.5.0",
+    "hexo-generator-tag": "^2.0.0",
+    "hexo-renderer-marked": "^7.0.1",
+    "hexo-renderer-pug": "^3.0.0",
+    "hexo-renderer-stylus": "^3.0.1",
+    "hexo-theme-butterfly": "^5.7.3",
+    "hexo-wordcount": "^6.0.1"
+  }
+}
