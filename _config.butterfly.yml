@@ -368,9 +368,7 @@ snackbar:
   enable: false
 instantpage: true
 lazyload:
-  enable: true
-  native: true
-  field: site
+  enable: false
 pwa:
   enable: false
 Open_Graph_meta:

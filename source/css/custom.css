@@ -744,18 +744,42 @@ html[data-theme="dark"] .about-chips span {
   color: #d7e4ff;
 }
 
-/* ---------- 9. 页脚：一小片夜空 ---------- */
+/* ---------- 9. 页脚：日间淡蓝 / 夜间深蓝 ---------- */
 #footer {
+  --footer-bg: #0d1935;
+  --footer-glow-1: rgba(143, 208, 255, 0.18);
+  --footer-glow-2: rgba(255, 183, 212, 0.1);
+  --footer-gradient-1: #0a132b;
+  --footer-gradient-2: #12234a;
+  --footer-gradient-3: #1d3970;
+  --footer-text: #dbe6ff;
+  --footer-link: #e8f1ff;
+  --footer-link-hover: #ffd6e6;
+  --footer-border: rgba(255, 255, 255, 0.08);
+  --footer-shine: rgba(255, 255, 255, 0.45);
   position: relative;
   overflow: hidden;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  background-color: #223a90 !important;
+  border-top: 1px solid var(--footer-border);
+  background-color: var(--footer-bg) !important;
   background-image:
-    radial-gradient(circle at 12% 18%, rgba(143, 208, 255, 0.34), transparent 36%),
-    radial-gradient(circle at 88% 86%, rgba(255, 183, 212, 0.24), transparent 38%),
-    linear-gradient(135deg, #17265f 0%, #2947a8 46%, #4b78dc 100%) !important;
+    radial-gradient(circle at 12% 18%, var(--footer-glow-1), transparent 36%),
+    radial-gradient(circle at 88% 86%, var(--footer-glow-2), transparent 38%),
+    linear-gradient(135deg, var(--footer-gradient-1) 0%, var(--footer-gradient-2) 46%, var(--footer-gradient-3) 100%) !important;
   background-position: center !important;
   background-size: cover !important;
+}
+html[data-theme="light"] #footer {
+  --footer-bg: #e1edff;
+  --footer-glow-1: rgba(255, 255, 255, 0.78);
+  --footer-glow-2: rgba(255, 183, 212, 0.16);
+  --footer-gradient-1: #f0f6ff;
+  --footer-gradient-2: #e1edff;
+  --footer-gradient-3: #d2e3ff;
+  --footer-text: #42557a;
+  --footer-link: #2f5ba8;
+  --footer-link-hover: #a84977;
+  --footer-border: rgba(91, 134, 229, 0.18);
+  --footer-shine: rgba(91, 134, 229, 0.35);
 }
 #footer::before {
   content: "";
@@ -764,8 +788,11 @@ html[data-theme="dark"] .about-chips span {
   left: 50%;
   width: min(540px, 70%);
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+  background: linear-gradient(90deg, transparent, var(--footer-shine), transparent);
   transform: translateX(-50%);
+}
+#footer > * {
+  color: var(--footer-text);
 }
 #footer .footer-other {
   padding: 34px 20px 32px;
@@ -780,10 +807,10 @@ html[data-theme="dark"] .about-chips span {
   opacity: 0.95;
 }
 #footer a {
-  color: #e8f1ff;
+  color: var(--footer-link);
 }
 #footer a:hover {
-  color: #ffd6e6;
+  color: var(--footer-link-hover);
 }
 
 /* ---------- 10. 小屏适配 ---------- */
