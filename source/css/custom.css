@@ -110,7 +110,7 @@ html[data-theme="dark"] #page-header.nav-fixed #nav {
   padding: 0 20px;
 }
 #page-header.full_page #site-info::before {
-  content: "WELCOME TO MY LITTLE WORLD";
+  content: "WELCOME TO MY BLOG";
   display: block;
   margin-bottom: 16px;
   color: rgba(214, 233, 255, 0.8);

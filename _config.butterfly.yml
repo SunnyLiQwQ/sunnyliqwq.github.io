@@ -40,11 +40,11 @@ avatar:
   effect: false
 
 disable_top_img: false
-default_top_img: /img/banners/inner.svg
-index_img: /img/banners/DeepseekBackground1.jpg
-archive_img: /img/banners/inner.svg
-tag_img: /img/banners/inner.svg
-category_img: /img/banners/inner.svg
+default_top_img: /img/banners/Banner-20261227.jpg
+index_img: /img/banners/Banner-20261227.jpg
+archive_img: /img/banners/Banner-20261227.jpg
+tag_img: /img/banners/Banner-20261227.jpg
+category_img: /img/banners/Banner-20261227.jpg
 tag_per_img:
 category_per_img:
 footer_img: false

@@ -1,7 +1,7 @@
 ---
 title: 关于
 date: 2026-12-26 12:00:00
-top_img: /img/banners/inner.svg
+top_img: /img/banners/Banner-20261227.jpg
 comments: false
 ---
 
@@ -10,7 +10,7 @@ comments: false
   <div class="about-hero-text">
     <p class="about-greeting">Hello, I'm</p>
     <div class="about-name">SunnyLiQwQ</div>
-    <p class="about-tagline">用镜头和代码，记录每一束光。</p>
+    <p class="about-tagline">時は流れて、大切な人といつかまた巡り会えますように</p>
     <div class="about-chips">
       <span>📷 光影记录</span>
       <span>💻 技术笔记</span>
@@ -42,7 +42,3 @@ comments: false
 ## 联系我
 
 GitHub、邮箱等联系方式还没有公开，等我想好了再来补充。在此之前，愿你今天也有好心情 ✨
-
-{% note info flat %}
-这是默认的「关于」页面文案，你可以在 `source/about/index.md` 中把它替换成自己的真实介绍。
-{% endnote %}
