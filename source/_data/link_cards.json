@@ -1,0 +1,756 @@
+{
+  "internal": {
+    "20230806-01": {
+      "title": "物理学习笔记-角动量与转动惯量",
+      "description": "从力矩与角动量出发，理解转动惯量的定义，并计算常见刚体的转动惯量。",
+      "path": "/posts/2023/08/06/20230806-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2023/08/06/20230806-01/",
+      "date": "2023-08-06",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20230806-01/01.jpg",
+      "zhihu_id": "648281459"
+    },
+    "20230909-01": {
+      "title": "物理学习笔记-圆周运动与向心力",
+      "description": "梳理圆周运动的角量描述，推导向心加速度，并分析向心力的来源。",
+      "path": "/posts/2023/09/09/20230909-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2023/09/09/20230909-01/",
+      "date": "2023-09-09",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20230909-01/01.jpg",
+      "zhihu_id": "655301256"
+    },
+    "20230912-01": {
+      "title": "物理学习笔记-天体运动基础",
+      "description": "从开普勒定律和万有引力出发，介绍卫星、宇宙速度与天体运动的基本规律。",
+      "path": "/posts/2023/09/12/20230912-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2023/09/12/20230912-01/",
+      "date": "2023-09-12",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20230912-01/01.jpg",
+      "zhihu_id": "655306655"
+    },
+    "20230914-01": {
+      "title": "物理学习笔记-功，能量，动量与冲量",
+      "description": "整理功、功率、动能、势能与动量、冲量等概念及其定理。",
+      "path": "/posts/2023/09/14/20230914-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2023/09/14/20230914-01/",
+      "date": "2023-09-14",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20230914-01/01.jpg",
+      "zhihu_id": "655547885"
+    },
+    "20230915-01": {
+      "title": "物理学习笔记-静电学",
+      "description": "讲解电荷、电场、电势、高斯定理与静电场中的导体等基础内容。",
+      "path": "/posts/2023/09/15/20230915-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2023/09/15/20230915-01/",
+      "date": "2023-09-15",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20230915-01/01.jpg",
+      "zhihu_id": "656123156"
+    },
+    "20230927-01": {
+      "title": "物理浅谈-多普勒效应",
+      "description": "从波源与观察者的相对运动出发，理解频率变化和多普勒效应。",
+      "path": "/posts/2023/09/27/20230927-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2023/09/27/20230927-01/",
+      "date": "2023-09-27",
+      "column": "SunnyLiの物理浅谈",
+      "image": "/images/zhihu/20230927-01/01.jpg",
+      "zhihu_id": "656326109"
+    },
+    "20231003-01": {
+      "title": "物理浅谈-量纲分析",
+      "description": "用几个例子说明量纲分析如何检验公式、估算结果和辅助解题。",
+      "path": "/posts/2023/10/03/20231003-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2023/10/03/20231003-01/",
+      "date": "2023-10-03",
+      "column": "SunnyLiの物理浅谈",
+      "image": "/images/zhihu/20231003-01/01.jpg",
+      "zhihu_id": "659400517"
+    },
+    "20231010-01": {
+      "title": "物理学习笔记-稳恒电流",
+      "description": "介绍电流、电阻、欧姆定律、电功与电功率等稳恒电流知识。",
+      "path": "/posts/2023/10/10/20231010-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2023/10/10/20231010-01/",
+      "date": "2023-10-10",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20231010-01/01.jpg",
+      "zhihu_id": "656225214"
+    },
+    "20240217-01": {
+      "title": "物理学习笔记-电磁感应",
+      "description": "梳理磁通量、电磁感应定律、楞次定律与动生、感生电动势。",
+      "path": "/posts/2024/02/17/20240217-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/02/17/20240217-01/",
+      "date": "2024-02-17",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20240217-01/01.jpg",
+      "zhihu_id": "656225807"
+    },
+    "20240223-01": {
+      "title": "物理专题笔记-质点系动力学与质心运动定理",
+      "description": "从质心与内力做功出发，理解质点系动量定理和质心运动定理。",
+      "path": "/posts/2024/02/23/20240223-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/02/23/20240223-01/",
+      "date": "2024-02-23",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "",
+      "zhihu_id": "683443870"
+    },
+    "20240312-01": {
+      "title": "物理浅谈-电偶极子",
+      "description": "介绍电偶极矩的定义，以及电偶极子在电场中的受力与势能。",
+      "path": "/posts/2024/03/12/20240312-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/03/12/20240312-01/",
+      "date": "2024-03-12",
+      "column": "SunnyLiの物理浅谈",
+      "image": "/images/zhihu/20240312-01/01.jpg",
+      "zhihu_id": "686480638"
+    },
+    "20240324-01": {
+      "title": "两正电荷间的有约束简谐运动",
+      "description": "分析两个固定正电荷之间带电质点的微小振动，并求其运动周期。",
+      "path": "/posts/2024/03/24/20240324-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/03/24/20240324-01/",
+      "date": "2024-03-24",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20240324-01/01.jpg",
+      "zhihu_id": "688726811"
+    },
+    "20240401-01": {
+      "title": "用虚功原理与最小势能原理解决静力学平衡问题",
+      "description": "借助虚功原理与最小势能原理，用能量方法处理静力学平衡问题。",
+      "path": "/posts/2024/04/01/20240401-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/04/01/20240401-01/",
+      "date": "2024-04-01",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20240401-01/01.jpg",
+      "zhihu_id": "690254359"
+    },
+    "20240405-01": {
+      "title": "大摆角单摆的运动周期",
+      "description": "不采用小角度近似，推导大摆角单摆的周期并讨论椭圆积分结果。",
+      "path": "/posts/2024/04/05/20240405-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/04/05/20240405-01/",
+      "date": "2024-04-05",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20240405-01/01.png",
+      "zhihu_id": "690798897"
+    },
+    "20240723-01": {
+      "title": "物理专题笔记-几何光学变折射率问题",
+      "description": "讨论折射率随位置变化时光线的传播，介绍梯度折射率介质中的几何光学。",
+      "path": "/posts/2024/07/23/20240723-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/07/23/20240723-01/",
+      "date": "2024-07-23",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "/images/zhihu/20240723-01/01.jpg",
+      "zhihu_id": "710486159"
+    },
+    "20240724-01": {
+      "title": "定量分析彩虹成因与二级彩虹",
+      "description": "以球状水滴为模型，计算光线折射与反射的偏折角，解释彩虹成因。",
+      "path": "/posts/2024/07/24/20240724-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/07/24/20240724-01/",
+      "date": "2024-07-24",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20240724-01/01.jpg",
+      "zhihu_id": "710542334"
+    },
+    "20240724-02": {
+      "title": "物理学习笔记-振动与波",
+      "description": "系统整理简谐振动、阻尼与受迫振动、波动方程及波的传播规律。",
+      "path": "/posts/2024/07/24/20240724-02/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/07/24/20240724-02/",
+      "date": "2024-07-24",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20240724-02/01.jpg",
+      "zhihu_id": "664679484"
+    },
+    "20240725-01": {
+      "title": "变折射率多模光纤问题",
+      "description": "以阶跃型和渐变型光纤为例，分析变折射率介质中的光线传播。",
+      "path": "/posts/2024/07/25/20240725-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/07/25/20240725-01/",
+      "date": "2024-07-25",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20240725-01/01.jpg",
+      "zhihu_id": "710759889"
+    },
+    "20240810-01": {
+      "title": "任意引力场下的匀质弹簧的自重伸长",
+      "description": "计算匀质弹簧在自身重力及一般引力场作用下的总伸长量。",
+      "path": "/posts/2024/08/10/20240810-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/08/10/20240810-01/",
+      "date": "2024-08-10",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20240810-01/01.jpg",
+      "zhihu_id": "713316165"
+    },
+    "20240813-01": {
+      "title": "物理专题笔记-几何光学的矩阵方法",
+      "description": "用传播矩阵描述光线经过透镜、介质界面和光学系统的变换。",
+      "path": "/posts/2024/08/13/20240813-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/08/13/20240813-01/",
+      "date": "2024-08-13",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "/images/zhihu/20240813-01/01.jpg",
+      "zhihu_id": "714144934"
+    },
+    "20240815-01": {
+      "title": "物理学习笔记-天体运动进阶",
+      "description": "从拉格朗日点、椭圆轨道到能量与角动量，深入讨论天体运动。",
+      "path": "/posts/2024/08/15/20240815-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/08/15/20240815-01/",
+      "date": "2024-08-15",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20240815-01/01.jpg",
+      "zhihu_id": "685016336"
+    },
+    "20240904-01": {
+      "title": "带电粒子在复合场中的运动",
+      "description": "分析带电粒子在电场、磁场及有阻力情形下的运动轨迹与规律。",
+      "path": "/posts/2024/09/04/20240904-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/09/04/20240904-01/",
+      "date": "2024-09-04",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20240904-01/01.jpg",
+      "zhihu_id": "718078805"
+    },
+    "20240917-01": {
+      "title": "相对论条件下的齐奥尔科夫斯基公式（火箭加速问题）",
+      "description": "在狭义相对论框架下重新推导火箭加速公式与速度增量关系。",
+      "path": "/posts/2024/09/17/20240917-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/09/17/20240917-01/",
+      "date": "2024-09-17",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20240917-01/01.jpg",
+      "zhihu_id": "720531210"
+    },
+    "20241208-01": {
+      "title": "物理学习笔记-热学1（热力学基础与气体）",
+      "description": "介绍平衡态、状态参量、理想气体状态方程与气体动理论。",
+      "path": "/posts/2024/12/08/20241208-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/12/08/20241208-01/",
+      "date": "2024-12-08",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20241208-01/01.jpg",
+      "zhihu_id": "702990401"
+    },
+    "20241209-01": {
+      "title": "物理学习笔记-热学2（热传递，固体液体与物态变化）",
+      "description": "梳理热传导、热对流、热辐射以及固液气三态变化的基础知识。",
+      "path": "/posts/2024/12/09/20241209-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2024/12/09/20241209-01/",
+      "date": "2024-12-09",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20241209-01/01.jpg",
+      "zhihu_id": "11459932580"
+    },
+    "20250120-01": {
+      "title": "索末菲椭圆轨道原子模型参数的推导",
+      "description": "在玻尔模型基础上引入椭圆轨道，推导索末菲原子模型的相关参数。",
+      "path": "/posts/2025/01/20/20250120-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/01/20/20250120-01/",
+      "date": "2025-01-20",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20250120-01/01.png",
+      "zhihu_id": "19538567308"
+    },
+    "20250420-01": {
+      "title": "金属置换酸中氢元素产生氢气的质量公式",
+      "description": "讨论等质量金属与足量稀酸反应时，生成氢气质量的一般计算公式。",
+      "path": "/posts/2025/04/20/20250420-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/04/20/20250420-01/",
+      "date": "2025-04-20",
+      "column": "",
+      "image": "/images/zhihu/20250420-01/01.png",
+      "zhihu_id": "1897376882221102238"
+    },
+    "20250605-01": {
+      "title": "物理学习笔记-热学3（热力学第一定律与热力学循环）",
+      "description": "讲解热力学第一定律、典型热力学过程及循环效率的计算。",
+      "path": "/posts/2025/06/05/20250605-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/06/05/20250605-01/",
+      "date": "2025-06-05",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20250605-01/01.jpg",
+      "zhihu_id": "11679376575"
+    },
+    "20250614-01": {
+      "title": "日本語自学笔记1-假名与五十音",
+      "description": "整理平假名、片假名、五十音图以及日语发音的基础知识。",
+      "path": "/posts/2025/06/14/20250614-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/06/14/20250614-01/",
+      "date": "2025-06-14",
+      "column": "SunnyLiの日本語自学笔记",
+      "image": "",
+      "zhihu_id": "1917282508283809810"
+    },
+    "20250615-01": {
+      "title": "日本語自学笔记2-名词",
+      "description": "介绍日语名词的基本句型、判断句与名词修饰的常见用法。",
+      "path": "/posts/2025/06/15/20250615-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/06/15/20250615-01/",
+      "date": "2025-06-15",
+      "column": "SunnyLiの日本語自学笔记",
+      "image": "",
+      "zhihu_id": "1917349034932274973"
+    },
+    "20250615-02": {
+      "title": "日本語自学笔记3-い形容词",
+      "description": "整理い形容词的变形、句型以及修饰名词和活用为名词的方法。",
+      "path": "/posts/2025/06/15/20250615-02/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/06/15/20250615-02/",
+      "date": "2025-06-15",
+      "column": "SunnyLiの日本語自学笔记",
+      "image": "",
+      "zhihu_id": "1917588543766790670"
+    },
+    "20250703-01": {
+      "title": "日本語自学笔记4-な形容词（形容动词）",
+      "description": "介绍な形容词的变形、修饰名词的方式及常用句型。",
+      "path": "/posts/2025/07/03/20250703-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/07/03/20250703-01/",
+      "date": "2025-07-03",
+      "column": "SunnyLiの日本語自学笔记",
+      "image": "",
+      "zhihu_id": "1924130670663438693"
+    },
+    "20250715-01": {
+      "title": "物理学习笔记-热学4（热力学函数与麦克斯韦关系）",
+      "description": "引入熵、焓、亥姆霍兹与吉布斯自由能，并推导麦克斯韦关系。",
+      "path": "/posts/2025/07/15/20250715-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/07/15/20250715-01/",
+      "date": "2025-07-15",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20250715-01/01.jpg",
+      "zhihu_id": "1913751880485560906"
+    },
+    "20250719-01": {
+      "title": "物理学习笔记-热学5（麦克斯韦分布律）",
+      "description": "从误差函数出发，推导麦克斯韦速率分布及其统计平均量。",
+      "path": "/posts/2025/07/19/20250719-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/07/19/20250719-01/",
+      "date": "2025-07-19",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20250719-01/01.jpg",
+      "zhihu_id": "1913753226181842425"
+    },
+    "20250721-01": {
+      "title": "完全消反膜的折射率关系",
+      "description": "分析单层增透膜的反射条件，讨论完全消反所需的折射率与厚度关系。",
+      "path": "/posts/2025/07/21/20250721-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/07/21/20250721-01/",
+      "date": "2025-07-21",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20250721-01/01.png",
+      "zhihu_id": "1930702015761212717"
+    },
+    "20250722-01": {
+      "title": "玻片组透射起振器的偏振度",
+      "description": "利用菲涅尔公式计算玻片组透射光的偏振度，理解偏振起振原理。",
+      "path": "/posts/2025/07/22/20250722-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/07/22/20250722-01/",
+      "date": "2025-07-22",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20250722-01/01.png",
+      "zhihu_id": "1931108401452135134"
+    },
+    "20250804-01": {
+      "title": "物理学习笔记-几何光学",
+      "description": "从费马原理出发，系统推导几何光学中的成像公式与典型光学系统结论。",
+      "path": "/posts/2025/08/04/20250804-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/08/04/20250804-01/",
+      "date": "2025-08-04",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20250804-01/01.jpg",
+      "zhihu_id": "1935714904855261693"
+    },
+    "20250804-02": {
+      "title": "物理专题笔记-坐标系与参考系变换",
+      "description": "整理曲线坐标系、参考系变换以及质点运动学的数学准备。",
+      "path": "/posts/2025/08/04/20250804-02/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/08/04/20250804-02/",
+      "date": "2025-08-04",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "/images/zhihu/20250804-02/01.jpg",
+      "zhihu_id": "1935806834054238350"
+    },
+    "20250805-01": {
+      "title": "SunnyLiの物理笔记目录",
+      "description": "SunnyLiQwQ 物理笔记的篇目索引，按力学、电磁学、热学、光学等主题整理。",
+      "path": "/posts/2025/08/05/20250805-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/08/05/20250805-01/",
+      "date": "2025-08-05",
+      "column": "",
+      "image": "",
+      "zhihu_id": "1936085167388226572"
+    },
+    "20250805-02": {
+      "title": "物理专题笔记-静力学",
+      "description": "系统整理力系、约束、平衡条件与静力学分析的基本方法。",
+      "path": "/posts/2025/08/05/20250805-02/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/08/05/20250805-02/",
+      "date": "2025-08-05",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "/images/zhihu/20250805-02/01.jpg",
+      "zhihu_id": "1936096557964437473"
+    },
+    "20250806-01": {
+      "title": "物理专题笔记-简单分析力学",
+      "description": "介绍系统、位形、约束与广义坐标，走进拉格朗日分析力学。",
+      "path": "/posts/2025/08/06/20250806-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/08/06/20250806-01/",
+      "date": "2025-08-06",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "",
+      "zhihu_id": "1936223791865913429"
+    },
+    "20250807-01": {
+      "title": "物理专题笔记-偶极子专题",
+      "description": "借助勒让德多项式与多极展开，讨论电偶极子及相关场分布。",
+      "path": "/posts/2025/08/07/20250807-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/08/07/20250807-01/",
+      "date": "2025-08-07",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "/images/zhihu/20250807-01/01.jpg",
+      "zhihu_id": "1936407803079163956"
+    },
+    "20250808-01": {
+      "title": "物理学习笔记-波动光学1（光的电磁波理论）",
+      "description": "从麦克斯韦方程组出发，建立波动光学的电磁理论基础。",
+      "path": "/posts/2025/08/08/20250808-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/08/08/20250808-01/",
+      "date": "2025-08-08",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20250808-01/01.jpg",
+      "zhihu_id": "1936920344872059858"
+    },
+    "20250819-01": {
+      "title": "物理专题笔记-矢量运算与场论",
+      "description": "整理矢量代数、指标记号、梯度散度旋度与场论常用恒等式。",
+      "path": "/posts/2025/08/19/20250819-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/08/19/20250819-01/",
+      "date": "2025-08-19",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "",
+      "zhihu_id": "1939097983997150711"
+    },
+    "20250823-01": {
+      "title": "物理学习笔记-波动光学4（偏振）",
+      "description": "介绍光的偏振态、起偏与检偏，以及偏振光的数学描述。",
+      "path": "/posts/2025/08/23/20250823-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/08/23/20250823-01/",
+      "date": "2025-08-23",
+      "column": "SunnyLiの物理学习笔记",
+      "image": "/images/zhihu/20250823-01/01.jpg",
+      "zhihu_id": "1942218903855035392"
+    },
+    "20250827-01": {
+      "title": "物理学习笔记-波动光学5（介质界面光学）",
+      "description": "讨论光在介质界面的反射与折射、菲涅尔公式及能量分配。",
+      "path": "/posts/2025/08/27/20250827-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/08/27/20250827-01/",
+      "date": "2025-08-27",
+      "column": "",
+      "image": "/images/zhihu/20250827-01/01.jpg",
+      "zhihu_id": "1942642713729176295"
+    },
+    "20250829-01": {
+      "title": "物理专题笔记-复杂振动",
+      "description": "讨论多自由度耦合振动、简正模与连续系统的复杂振动问题。",
+      "path": "/posts/2025/08/29/20250829-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/08/29/20250829-01/",
+      "date": "2025-08-29",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "/images/zhihu/20250829-01/01.png",
+      "zhihu_id": "1943831395861524907"
+    },
+    "20250915-01": {
+      "title": "物理专题笔记-有心力与有心运动",
+      "description": "总结有心力场中的运动方程、轨道性质与典型有心运动问题。",
+      "path": "/posts/2025/09/15/20250915-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/09/15/20250915-01/",
+      "date": "2025-09-15",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "",
+      "zhihu_id": "1936022194992952472"
+    },
+    "20250921-01": {
+      "title": "日本語自学笔记5-动词ます形",
+      "description": "整理日语动词分类及ます形的变形规则与常用句型。",
+      "path": "/posts/2025/09/21/20250921-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/09/21/20250921-01/",
+      "date": "2025-09-21",
+      "column": "SunnyLiの日本語自学笔记",
+      "image": "",
+      "zhihu_id": "1937290879388845626"
+    },
+    "20250921-02": {
+      "title": "日本語自学笔记6-动词て形",
+      "description": "说明て形的变形方法，以及表示连续、请求、原因等用法。",
+      "path": "/posts/2025/09/21/20250921-02/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/09/21/20250921-02/",
+      "date": "2025-09-21",
+      "column": "SunnyLiの日本語自学笔记",
+      "image": "",
+      "zhihu_id": "1953189784160833680"
+    },
+    "20250921-03": {
+      "title": "日本語自学笔记7-动词た形",
+      "description": "介绍た形的变形规则，以及过去时、完了、经验和劝告等用法。",
+      "path": "/posts/2025/09/21/20250921-03/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/09/21/20250921-03/",
+      "date": "2025-09-21",
+      "column": "SunnyLiの日本語自学笔记",
+      "image": "",
+      "zhihu_id": "1953203850199675898"
+    },
+    "20250921-04": {
+      "title": "日本語自学笔记8-动词ない形",
+      "description": "整理ない形的变形方法，以及否定、请求和建议等表达。",
+      "path": "/posts/2025/09/21/20250921-04/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/09/21/20250921-04/",
+      "date": "2025-09-21",
+      "column": "SunnyLiの日本語自学笔记",
+      "image": "",
+      "zhihu_id": "1953221491652006096"
+    },
+    "20250922-01": {
+      "title": "日本語自学笔记9-句间连接词",
+      "description": "总结日语中表示转折、因果、承接等关系的句间连接词。",
+      "path": "/posts/2025/09/22/20250922-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/09/22/20250922-01/",
+      "date": "2025-09-22",
+      "column": "SunnyLiの日本語自学笔记",
+      "image": "",
+      "zhihu_id": "1953235593564787546"
+    },
+    "20251120-01": {
+      "title": "物理专题笔记-波动",
+      "description": "从简谐波到波动方程，讨论波的能量、叠加、干涉与驻波。",
+      "path": "/posts/2025/11/20/20251120-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/11/20/20251120-01/",
+      "date": "2025-11-20",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "/images/zhihu/20251120-01/01.jpg",
+      "zhihu_id": "1948887827858330276"
+    },
+    "20251208-01": {
+      "title": "物理专题笔记-刚体运动",
+      "description": "介绍刚体运动的描述、转动惯量、角动量与刚体定轴转动定律。",
+      "path": "/posts/2025/12/08/20251208-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/12/08/20251208-01/",
+      "date": "2025-12-08",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "/images/zhihu/20251208-01/01.jpg",
+      "zhihu_id": "1948887738972640296"
+    },
+    "20251209-01": {
+      "title": "物理专题笔记-光力类比",
+      "description": "借助拉格朗日力学与最小作用量原理，建立几何光学与经典力学的类比。",
+      "path": "/posts/2025/12/09/20251209-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/12/09/20251209-01/",
+      "date": "2025-12-09",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "",
+      "zhihu_id": "1981839545549988061"
+    },
+    "20251213-01": {
+      "title": "物理专题笔记-矩阵刚体力学",
+      "description": "利用矩阵方法处理刚体定点转动、惯量张量与角速度变换。",
+      "path": "/posts/2025/12/13/20251213-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/12/13/20251213-01/",
+      "date": "2025-12-13",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "/images/zhihu/20251213-01/01.jpg",
+      "zhihu_id": "1982891934906336881"
+    },
+    "20251214-01": {
+      "title": "约束法与求导法解决刚体运动关联类问题",
+      "description": "比较约束法与求导法，分析刚体系统中各点速度、加速度的关联。",
+      "path": "/posts/2025/12/14/20251214-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/12/14/20251214-01/",
+      "date": "2025-12-14",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20251214-01/01.png",
+      "zhihu_id": "1983572569014690319"
+    },
+    "20251215-01": {
+      "title": "有限大圆形平板电容器在空间中的电势分布",
+      "description": "求解有限大平行圆板电容器在全空间的电势分布。",
+      "path": "/posts/2025/12/15/20251215-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/12/15/20251215-01/",
+      "date": "2025-12-15",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20251215-01/01.jpg",
+      "zhihu_id": "1983985714577289597"
+    },
+    "20251220-01": {
+      "title": "正多边形铰接刚性杆框架碰地问题",
+      "description": "分析正多边形铰接杆框架与地面完全非弹性碰撞后的运动。",
+      "path": "/posts/2025/12/20/20251220-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/12/20/20251220-01/",
+      "date": "2025-12-20",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20251220-01/01.jpg",
+      "zhihu_id": "1985092576483764126"
+    },
+    "20251221-01": {
+      "title": "金属棒在电磁场中的导轨上的运动",
+      "description": "归纳单棒与双棒在磁场导轨上运动时的电磁感应与动力学问题。",
+      "path": "/posts/2025/12/21/20251221-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2025/12/21/20251221-01/",
+      "date": "2025-12-21",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20251221-01/01.jpg",
+      "zhihu_id": "719614766"
+    },
+    "20260328-01": {
+      "title": "相对论条件下的谐振子",
+      "description": "在狭义相对论框架下建立谐振子方程，并求其一阶近似解。",
+      "path": "/posts/2026/03/28/20260328-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2026/03/28/20260328-01/",
+      "date": "2026-03-28",
+      "column": "SunnyLiの物理题库",
+      "image": "",
+      "zhihu_id": "2021327895075849521"
+    },
+    "20260420-01": {
+      "title": "相对论条件下的变质量问题",
+      "description": "讨论相对论变质量系统的动力学建模与典型变质量问题。",
+      "path": "/posts/2026/04/20/20260420-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2026/04/20/20260420-01/",
+      "date": "2026-04-20",
+      "column": "SunnyLiの物理题库",
+      "image": "",
+      "zhihu_id": "2029322103925617016"
+    },
+    "20260510-01": {
+      "title": "物理专题笔记-弹性体力学",
+      "description": "从应力与应变出发，介绍弹性体力学的基本方程与典型应用。",
+      "path": "/posts/2026/05/10/20260510-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2026/05/10/20260510-01/",
+      "date": "2026-05-10",
+      "column": "SunnyLiの物理专题笔记",
+      "image": "",
+      "zhihu_id": "2036553163365406024"
+    },
+    "20260512-01": {
+      "title": "刚性与弹性体烟囱的倾倒问题",
+      "description": "分析烟囱倾倒过程中刚体与弹性体模型的转动及能量变化。",
+      "path": "/posts/2026/05/12/20260512-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2026/05/12/20260512-01/",
+      "date": "2026-05-12",
+      "column": "SunnyLiの物理题库",
+      "image": "",
+      "zhihu_id": "2037268106675008708"
+    },
+    "20260809-01": {
+      "title": "热力学热机广义循环",
+      "description": "以六过程广义循环为例，计算热机吸放热、效率与平均有效压力。",
+      "path": "/posts/2026/08/09/20260809-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2026/08/09/20260809-01/",
+      "date": "2026-08-09",
+      "column": "SunnyLiの物理题库",
+      "image": "/images/zhihu/20260809-01/01.png",
+      "zhihu_id": "2069458836839216537"
+    }
+  },
+  "external": {
+    "https://zhuanlan.zhihu.com/p/114888304": {
+      "title": "狭义相对论笔记3 电磁学有关参量的变换",
+      "description": "从洛伦兹变换出发，整理电磁学参量在狭义相对论中的变换关系。",
+      "author": "我好菜啊",
+      "published": "2020-03-21",
+      "url": "https://zhuanlan.zhihu.com/p/114888304",
+      "image": "/images/link-cards/external-114888304.jpg",
+      "source": "知乎"
+    },
+    "https://zhuanlan.zhihu.com/p/1931008405033685631": {
+      "title": "矩阵【第1讲】～认识矩阵",
+      "description": "面向初学者的矩阵入门笔记，从矩阵的基本概念与记号讲起。",
+      "author": "晋公标记点",
+      "published": "2025-07-22",
+      "url": "https://zhuanlan.zhihu.com/p/1931008405033685631",
+      "image": "/images/link-cards/external-1931008405033685631.jpg",
+      "source": "知乎"
+    },
+    "https://zhuanlan.zhihu.com/p/1934386639754470905": {
+      "title": "物竞随意谈|矩阵光学：看那击穿时空的光线",
+      "description": "用矩阵方法讨论几何光学的进阶专栏文章，从另一种视角看光线的传播。",
+      "author": "孤独瑞",
+      "published": "2025-08-01",
+      "url": "https://zhuanlan.zhihu.com/p/1934386639754470905",
+      "image": "/images/link-cards/external-1934386639754470905.jpg",
+      "source": "知乎"
+    },
+    "https://zhuanlan.zhihu.com/p/1983679837420930647": {
+      "title": "圆盘电容器电势的精确解",
+      "description": "关于圆形电容器在空间中电势分布的精确解。",
+      "author": "知乎专栏",
+      "published": "",
+      "url": "https://zhuanlan.zhihu.com/p/1983679837420930647",
+      "image": "",
+      "source": "知乎"
+    },
+    "https://zhuanlan.zhihu.com/p/342397329": {
+      "title": "【经典力学】开普勒势与谐振子势的对偶",
+      "description": "讨论开普勒势与谐振子势的对偶关系，以及 Bertrand 定理的背景。",
+      "author": "旭-ASAHI",
+      "published": "2021-01-07",
+      "url": "https://zhuanlan.zhihu.com/p/342397329",
+      "image": "/images/link-cards/external-342397329.jpg",
+      "source": "知乎"
+    },
+    "https://zhuanlan.zhihu.com/p/374761611": {
+      "title": "分析力学读书笔记：Bertrand 定理",
+      "description": "从经典力学出发理解 Bertrand 定理：为什么只有平方反比引力与谐振子势能产生闭合轨道。",
+      "author": "烤羚羊",
+      "published": "2021-05-24",
+      "url": "https://zhuanlan.zhihu.com/p/374761611",
+      "image": "/images/link-cards/external-374761611.jpg",
+      "source": "知乎"
+    },
+    "https://zhuanlan.zhihu.com/p/547791133": {
+      "title": "张量运算入门",
+      "description": "梳理并矢、张量及其常见运算的入门笔记。",
+      "author": "太阳与风",
+      "published": "2022-07-29",
+      "url": "https://zhuanlan.zhihu.com/p/547791133",
+      "image": "",
+      "source": "知乎"
+    },
+    "https://zhuanlan.zhihu.com/p/597529533": {
+      "title": "三体中提到的拉格朗日点",
+      "description": "介绍拉格朗日点（平动点）的由来，以及限制性三体问题中的五个特殊解。",
+      "author": "Vincent Chan",
+      "published": "2023-01-08",
+      "url": "https://zhuanlan.zhihu.com/p/597529533",
+      "image": "/images/link-cards/external-597529533.jpg",
+      "source": "知乎"
+    },
+    "https://zhuanlan.zhihu.com/p/697305630": {
+      "title": "拉普拉斯（Laplace）方程",
+      "description": "拉普拉斯方程的基础介绍，包括一维、二维与三维情形。",
+      "author": "Eric",
+      "published": "2024-05-12",
+      "url": "https://zhuanlan.zhihu.com/p/697305630",
+      "image": "/images/link-cards/external-697305630.jpg",
+      "source": "知乎"
+    },
+    "https://zhuanlan.zhihu.com/p/712754256": {
+      "title": "平方反比有心力场下二体轨道性质——运动时间",
+      "description": "平方反比有心力场中二体轨道运动时间的推导与讨论。",
+      "author": "脱碳甲醛",
+      "published": "2024-08-05",
+      "url": "https://zhuanlan.zhihu.com/p/712754256",
+      "image": "/images/link-cards/external-712754256.png",
+      "source": "知乎"
+    }
+  }
+}
