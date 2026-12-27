@@ -746,17 +746,17 @@ html[data-theme="dark"] .about-chips span {
 
 /* ---------- 9. 页脚：日间淡蓝 / 夜间深蓝 ---------- */
 #footer {
-  --footer-bg: #0d1935;
-  --footer-glow-1: rgba(143, 208, 255, 0.18);
-  --footer-glow-2: rgba(255, 183, 212, 0.1);
-  --footer-gradient-1: #0a132b;
-  --footer-gradient-2: #12234a;
-  --footer-gradient-3: #1d3970;
+  --footer-bg: #071126;
+  --footer-glow-1: rgba(143, 208, 255, 0.12);
+  --footer-glow-2: rgba(255, 183, 212, 0.07);
+  --footer-gradient-1: #050a18;
+  --footer-gradient-2: #0a1733;
+  --footer-gradient-3: #12264d;
   --footer-text: #dbe6ff;
   --footer-link: #e8f1ff;
   --footer-link-hover: #ffd6e6;
-  --footer-border: rgba(255, 255, 255, 0.08);
-  --footer-shine: rgba(255, 255, 255, 0.45);
+  --footer-border: rgba(255, 255, 255, 0.06);
+  --footer-shine: rgba(255, 255, 255, 0.32);
   position: relative;
   overflow: hidden;
   border-top: 1px solid var(--footer-border);
