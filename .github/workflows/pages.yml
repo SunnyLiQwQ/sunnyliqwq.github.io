@@ -6,6 +6,10 @@ on:
       - main
   workflow_dispatch:
 
+env:
+  # Keep Hexo's date parsing and generated permalinks consistent with the site timezone.
+  TZ: Asia/Shanghai
+
 # 允许这个工作流发布 Pages
 permissions:
   contents: read

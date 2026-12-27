@@ -41,7 +41,7 @@ avatar:
 
 disable_top_img: false
 default_top_img: /img/banners/inner.svg
-index_img: /img/banners/home.svg
+index_img: /img/banners/DeepseekBackground1.jpg
 archive_img: /img/banners/inner.svg
 tag_img: /img/banners/inner.svg
 category_img: /img/banners/inner.svg
@@ -85,9 +85,7 @@ subtitle:
   typed_option:
   source: false
   sub:
-    - 用镜头和代码，记录每一束光。
-    - 欢迎来到 SunnyLiQwQ 的小站。
-    - 慢慢写，慢慢生活。
+    - 時は流れて、大切な人といつかまた巡り会えますように
 index_layout: 3
 index_post_content:
   method: 2
@@ -146,7 +144,7 @@ aside:
     category: true
   card_author:
     enable: true
-    description: 用镜头和代码，记录每一束光。
+    description: 時は流れて、大切な人といつかまた巡り会えますように
     button:
       enable: false
       icon: fab fa-github
