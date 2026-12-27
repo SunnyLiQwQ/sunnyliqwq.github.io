@@ -845,3 +845,28 @@ html[data-theme="light"] #footer {
     padding: 20px;
   }
 }
+
+/* ---------- 11. 首页樱花飘落 ---------- */
+canvas#sakura-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 6;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  user-select: none;
+  opacity: 0;
+  animation: sakura-canvas-in 1.8s ease 0.35s forwards;
+}
+@keyframes sakura-canvas-in {
+  to {
+    opacity: 0.92;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  canvas#sakura-canvas {
+    display: none !important;
+    animation: none !important;
+  }
+}

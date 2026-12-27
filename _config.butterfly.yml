@@ -394,6 +394,7 @@ inject:
     - <link rel="stylesheet" href="/css/link-cards.css">
     - <link rel="stylesheet" href="/vendor/katex/katex.min.css">
   bottom:
+    - <script src="/js/sakura.js" defer></script>
 
 CDN:
   internal_provider: local
