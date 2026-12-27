@@ -254,13 +254,21 @@ share:
   use:
 
 # ---------- 评论 ----------
-# 暂时不开启。以后有了公开仓库，推荐用 Giscus（基于 GitHub Discussions，免费无后端）
 comments:
-  use:
+  use: [Waline]
   text: true
   lazyload: false
-  count: false
+  count: true
   card_post_count: false
+waline:
+  serverURL: https://sunnyliqwq-waline.netlify.app/.netlify/functions/comment
+  bg:
+  pageview: true
+  option:
+    lang: zh-CN
+    requiredMeta: [nick, mail]
+    login: enable
+    commentSorting: latest
 giscus:
   repo:
   repo_id:
