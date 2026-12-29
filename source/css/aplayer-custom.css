@@ -1,0 +1,70 @@
+/* ---------- 左下角 APlayer 音乐播放器 ---------- */
+#sunny-aplayer.aplayer-fixed {
+  z-index: 99;
+}
+
+#sunny-aplayer.aplayer-fixed .aplayer-body {
+  box-shadow: 0 8px 28px rgba(22, 48, 110, 0.18);
+}
+
+#sunny-aplayer .aplayer-list {
+  border-radius: 8px 8px 0 0;
+}
+
+/* 空歌单状态：显示提示文字，禁用无效的播放/切歌/进度条控件 */
+#sunny-aplayer.aplayer-empty .aplayer-pic {
+  pointer-events: none;
+  cursor: default;
+}
+
+#sunny-aplayer.aplayer-empty .aplayer-pic .aplayer-button {
+  opacity: 0.45;
+}
+
+#sunny-aplayer.aplayer-empty .aplayer-info .aplayer-controller {
+  opacity: 0.5;
+  pointer-events: none;
+  cursor: default;
+}
+
+#sunny-aplayer.aplayer-empty .aplayer-bar-wrap {
+  cursor: default !important;
+}
+
+/* 暗色主题适配 */
+html[data-theme="dark"] #sunny-aplayer.aplayer-fixed .aplayer-body {
+  background: rgba(18, 26, 48, 0.94);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
+}
+
+html[data-theme="dark"] #sunny-aplayer .aplayer-info {
+  border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="dark"] #sunny-aplayer .aplayer-title {
+  color: #eef4ff;
+}
+
+html[data-theme="dark"] #sunny-aplayer .aplayer-author {
+  color: #9fb0d0;
+}
+
+html[data-theme="dark"] #sunny-aplayer .aplayer-list {
+  background: #121a30;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="dark"] #sunny-aplayer .aplayer-list li {
+  border-bottom-color: rgba(255, 255, 255, 0.06);
+  color: #cfd9ee;
+}
+
+@media screen and (max-width: 480px) {
+  #sunny-aplayer.aplayer-fixed,
+  #sunny-aplayer.aplayer-fixed .aplayer-body {
+    max-width: 100vw;
+  }
+  #sunny-aplayer.aplayer-fixed .aplayer-body {
+    box-sizing: border-box;
+  }
+}

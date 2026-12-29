@@ -397,8 +397,12 @@ inject:
     - <link rel="stylesheet" href="/css/custom.css">
     - <link rel="stylesheet" href="/css/link-cards.css">
     - <link rel="stylesheet" href="/vendor/katex/katex.min.css">
+    - <link rel="stylesheet" href="/vendor/aplayer/APlayer.min.css">
+    - <link rel="stylesheet" href="/css/aplayer-custom.css">
   bottom:
     - <script src="/js/sakura.js" defer></script>
+    - <script src="/vendor/aplayer/APlayer.min.js" defer></script>
+    - <script src="/js/aplayer-init.js" defer></script>
 
 CDN:
   internal_provider: local
