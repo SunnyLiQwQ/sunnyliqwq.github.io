@@ -44,11 +44,11 @@ avatar:
   effect: false
 
 disable_top_img: false
-default_top_img: /img/banners/Banner-20261229.jpg
-index_img: /img/banners/Banner-20261229.jpg
-archive_img: /img/banners/Banner-20261229.jpg
-tag_img: /img/banners/Banner-20261229.jpg
-category_img: /img/banners/Banner-20261229.jpg
+default_top_img: /img/banners/Banner.jpg
+index_img: /img/banners/Banner.jpg
+archive_img: /img/banners/Banner.jpg
+tag_img: /img/banners/Banner.jpg
+category_img: /img/banners/Banner.jpg
 tag_per_img:
 category_per_img:
 footer_img: false

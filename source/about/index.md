@@ -1,7 +1,7 @@
 ---
 title: 关于
 date: 2026-12-26 12:00:00
-top_img: /img/banners/Banner-20261229.jpg
+top_img: /img/banners/Banner.jpg
 comments: false
 ---
 

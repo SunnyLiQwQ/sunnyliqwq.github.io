@@ -2,11 +2,23 @@
 
 const fs = require('fs');
 const path = require('path');
+const { execSync } = require('child_process');
 
 // Serve repository images through jsDelivr instead of GitHub Pages.
 // Gcore was the fastest jsDelivr route measured from the author's network.
+// Pin the CDN URL to the deployed commit so renamed/replaced images never hit
+// a stale jsDelivr cache entry from an earlier commit on @main.
+function resolveCdnRef () {
+  if (process.env.GITHUB_SHA) return process.env.GITHUB_SHA;
+  try {
+    return execSync('git rev-parse HEAD', { cwd: hexo.base_dir, encoding: 'utf8' }).trim();
+  } catch (err) {
+    return 'main';
+  }
+}
+
 const CDN_BASE =
-  'https://gcore.jsdelivr.net/gh/SunnyLiQwQ/sunnyliqwq.github.io@main/source';
+  `https://gcore.jsdelivr.net/gh/SunnyLiQwQ/sunnyliqwq.github.io@${resolveCdnRef()}/source`;
 
 // jsDelivr rejects single GitHub files larger than 20 MB; keep those on GitHub Pages.
 const MAX_CDN_FILE_BYTES = 20 * 1000 * 1000;
