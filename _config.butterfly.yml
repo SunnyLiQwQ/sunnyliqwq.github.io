@@ -346,7 +346,8 @@ activate_power_mode:
 canvas_ribbon:
   enable: false
 canvas_fluttering_ribbon:
-  enable: false
+  enable: true
+  mobile: false
 canvas_nest:
   enable: false
 fireworks:
@@ -403,7 +404,6 @@ inject:
     - <script src="/js/sakura.js" defer></script>
     - <script src="/vendor/aplayer/APlayer.min.js" defer></script>
     - <script src="/js/aplayer-init.js" defer></script>
-    - <script id="ribbon" src="/vendor/ribbon/ribbon.js" size="150" alpha="0.6" zIndex="-1"></script>
 
 CDN:
   internal_provider: local
@@ -417,3 +417,4 @@ CDN:
     typed: /vendor/typed/typed.umd.js
     medium_zoom: /vendor/medium-zoom/medium-zoom.min.js
     instantpage: /vendor/instantpage/instantpage.js
+    canvas_fluttering_ribbon: /vendor/ribbon/ribbon.js

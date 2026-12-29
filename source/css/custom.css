@@ -787,6 +787,11 @@ html[data-theme="dark"] .about-chips span {
 }
 
 /* ---------- 10. 小屏适配 ---------- */
+/* 飘带画布不拦截鼠标事件 */
+body > canvas:not(#sakura-canvas) {
+  pointer-events: none;
+}
+
 @media screen and (max-width: 768px) {
   #page-header.full_page #site-info::before {
     margin-bottom: 12px;

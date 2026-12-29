@@ -1,5 +1,4 @@
 ﻿ribbon.js
-Source: https://cdn.jsdelivr.net/gh/theme-next/theme-next-canvas-ribbon@1/canvas-ribbon.js
-Upstream: https://github.com/hustcc/ribbon.js (v1.0.1, MIT)
-File: ribbon.js (unmodified), downloaded from the URL above.
-Parameters are read from the script tag: size, alpha, zIndex.
+Source: butterfly-extsrc 1.1.6 (https://www.npmjs.com/package/butterfly-extsrc)
+File: dist/canvas-fluttering-ribbon.min.js (unmodified), downloaded from https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-fluttering-ribbon.min.js
+This is the continuously animated fluttering ribbon (requestAnimationFrame + HSL color cycle), not the click-to-redraw static ribbon.
