@@ -17,7 +17,7 @@ menu:
   分类: /categories/ || fas fa-folder-open
   标签: /tags/ || fas fa-tags
   关于: /about/ || fas fa-heart
-  开往: https://www.travellings.cn/go.html || travelling-icon
+  开往: https://www.travellings.cn/go.html || fas fa-train-subway
 
 # ---------- 代码块 ----------
 code_blocks:
