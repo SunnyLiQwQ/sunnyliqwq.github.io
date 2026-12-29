@@ -1,29 +1,105 @@
 /*
  * 左下角 APlayer 音乐播放器
  *
- * 当前歌单为空（只展示播放器界面）。
- * 以后要添加音乐，只需在 AUDIO_LIST 中按下面示例填入歌曲信息：
- *
- *   {
- *     name: '歌曲名',
- *     artist: '歌手',
- *     url: '/music/song.mp3',   // 本地音频或 https 直链
- *     cover: '/img/cover.jpg',  // 可选：封面图
- *     lrc: '/music/song.lrc'    // 可选：歌词文件
- *   }
+ * 曲目来自网易云歌单「Aplayer」：
+ * https://music.163.com/playlist?id=18810223889
+ * 每首歌使用网易云外链跳转地址，播放时由网易云重定向到音频流；
+ * 歌单更新后需要重新生成 AUDIO_LIST。
  */
 (function () {
   'use strict'
 
   var AUDIO_LIST = [
-    // 示例：
-    // {
-    //   name: '歌曲名',
-    //   artist: '歌手',
-    //   url: '/music/song.mp3',
-    //   cover: '/img/cover.jpg',
-    //   lrc: '/music/song.lrc'
-    // }
+    {
+      name: "Life is PIANO",
+      artist: "Junk",
+      url: "https://music.163.com/song/media/outer/url?id=2063500980.mp3",
+      cover: "https://p1.music.126.net/Y9zEzHIv3WAhBkqv8Nyk1w==/109951168735591129.jpg"
+    },
+    {
+      name: "cryout",
+      artist: "Ju_E",
+      url: "https://music.163.com/song/media/outer/url?id=2002948634.mp3",
+      cover: "https://p1.music.126.net/J7BHAOMrAFo4Y1vZWU8tfg==/109951168104694134.jpg"
+    },
+    {
+      name: "Nirv lucE",
+      artist: "しーけー",
+      url: "https://music.163.com/song/media/outer/url?id=1360575395.mp3",
+      cover: "https://p1.music.126.net/k3izDTG8rujRpOiz_-hE3g==/109951164016906995.jpg"
+    },
+    {
+      name: "Altale(アルタール)",
+      artist: "削除",
+      url: "https://music.163.com/song/media/outer/url?id=30148635.mp3",
+      cover: "https://p1.music.126.net/Jjqs_xLCpugzV3NhxelDFg==/109951165315388508.jpg"
+    },
+    {
+      name: "Alice's Suitcase",
+      artist: "Endorfin.",
+      url: "https://music.163.com/song/media/outer/url?id=1840065158.mp3",
+      cover: "https://p1.music.126.net/ju_WBVadQ_4QWY77r9pXNg==/109951165921962313.jpg"
+    },
+    {
+      name: "Paradise",
+      artist: "Sound Souler",
+      url: "https://music.163.com/song/media/outer/url?id=1320370455.mp3",
+      cover: "https://p1.music.126.net/SaNFi9CQ2WOfvxMSBzA9Uw==/109951163624366534.jpg"
+    },
+    {
+      name: "Capella",
+      artist: "ARForest",
+      url: "https://music.163.com/song/media/outer/url?id=2019021996.mp3",
+      cover: "https://p1.music.126.net/1RurdDQTCO7Qf4OzEQyj7g==/109951168280475506.jpg"
+    },
+    {
+      name: "Reinvent",
+      artist: "Sound Souler",
+      url: "https://music.163.com/song/media/outer/url?id=1320372076.mp3",
+      cover: "https://p1.music.126.net/SaNFi9CQ2WOfvxMSBzA9Uw==/109951163624366534.jpg"
+    },
+    {
+      name: "Snow Dance",
+      artist: "悠叶いのり",
+      url: "https://music.163.com/song/media/outer/url?id=1910425892.mp3",
+      cover: "https://p1.music.126.net/E_ghW3hFc1-bA6_cdG8RtQ==/109951166654207509.jpg"
+    },
+    {
+      name: "Last",
+      artist: "onoken",
+      url: "https://music.163.com/song/media/outer/url?id=1965041412.mp3",
+      cover: "https://p1.music.126.net/jfC9Vhlah7CrImvFES_1gA==/109951167689185250.jpg"
+    },
+    {
+      name: "Vainspire",
+      artist: "satella",
+      url: "https://music.163.com/song/media/outer/url?id=3315229345.mp3",
+      cover: "https://p1.music.126.net/-YMPXNNla0SIwMKs9Ub-qg==/109951172244910133.jpg"
+    },
+    {
+      name: "PRAGMATISM",
+      artist: "Laur",
+      url: "https://music.163.com/song/media/outer/url?id=1399840117.mp3",
+      cover: "https://p1.music.126.net/rR70wmNcne7mFYtl0_NglQ==/109951164459145520.jpg"
+    },
+    {
+      name: "epitaxy",
+      artist: "かめりあ",
+      url: "https://music.163.com/song/media/outer/url?id=2600753558.mp3",
+      cover: "https://p1.music.126.net/3JdqA0L5yqolQ3RHFwJRUA==/109951169706800623.jpg"
+    },
+    {
+      name: "Message",
+      artist: "くるぶっこちゃん / Phigros Official",
+      url: "https://music.163.com/song/media/outer/url?id=3460954067.mp3",
+      cover: "https://p1.music.126.net/csnVVhNVUdqQj92Bi-IILA==/109951174346828525.jpg"
+    },
+    {
+      name: "蘭",
+      artist: "Feryquitous",
+      url: "https://music.163.com/song/media/outer/url?id=34125473.mp3",
+      cover: "https://p1.music.126.net/vpCO2pew3KR8ss3_Mv7pag==/109951169504224049.jpg"
+    }
   ]
 
   function initAPlayer () {
