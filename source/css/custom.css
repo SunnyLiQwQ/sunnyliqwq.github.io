@@ -886,3 +886,34 @@ canvas#sakura-canvas {
 .social-icon i.zhihu-favicon::before {
   content: none;
 }
+
+/* ---------- 13. 开往（Travellings）导航图标 ---------- */
+/* 图标来源：https://www.travellings.cn/assets/travelling.png（亮色背景用）
+   https://www.travellings.cn/assets/travelling-dark.png（暗色背景用） */
+#menus i.fa-fw.travelling-icon,
+#sidebar-menus i.fa-fw.travelling-icon {
+  display: inline-block;
+  width: 1.35em;
+  height: 1em;
+  background: url("/img/travellings/travelling.png") center / 1.35em 1.35em no-repeat;
+  font-size: inherit;
+  font-style: normal;
+  line-height: 1;
+  vertical-align: -0.16em;
+}
+#menus i.fa-fw.travelling-icon::before,
+#sidebar-menus i.fa-fw.travelling-icon::before {
+  content: none;
+}
+/* 移动端侧栏：保留主题的图标列宽度，图标靠左对齐其它菜单项 */
+#sidebar-menus .menus_items .site-page i.fa-fw.travelling-icon {
+  background-position: left center;
+}
+/* 亮色主题下，页面顶部的大图导航背景为深色，使用官方暗色版图标（深底白字） */
+html[data-theme="light"] #page-header:not(.not-top-img):not(.nav-fixed) #menus i.fa-fw.travelling-icon,
+/* 暗色主题同样使用官方暗色版图标 */
+html[data-theme="dark"] #menus i.fa-fw.travelling-icon,
+html[data-theme="dark"] #sidebar-menus i.fa-fw.travelling-icon {
+  width: 1em;
+  background: url("/img/travellings/travelling-dark.png") center / contain no-repeat;
+}
