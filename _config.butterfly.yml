@@ -350,9 +350,7 @@ canvas_fluttering_ribbon:
 canvas_nest:
   enable: false
 fireworks:
-  enable: true
-  zIndex: 9999
-  mobile: false
+  enable: false
 click_heart:
   enable: false
 clickShowText:
@@ -405,7 +403,7 @@ inject:
     - <script src="/js/sakura.js" defer></script>
     - <script src="/vendor/aplayer/APlayer.min.js" defer></script>
     - <script src="/js/aplayer-init.js" defer></script>
-    - <script src="/vendor/canvas-nest/canvas-nest.min.js" color="91,134,229" opacity="0.55" zIndex="-1" count="99"></script>
+    - <script id="ribbon" src="/vendor/ribbon/ribbon.js" size="150" alpha="0.6" zIndex="-1"></script>
 
 CDN:
   internal_provider: local
@@ -419,4 +417,3 @@ CDN:
     typed: /vendor/typed/typed.umd.js
     medium_zoom: /vendor/medium-zoom/medium-zoom.min.js
     instantpage: /vendor/instantpage/instantpage.js
-    fireworks: /vendor/fireworks/fireworks.min.js

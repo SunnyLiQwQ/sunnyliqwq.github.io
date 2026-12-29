@@ -761,10 +761,6 @@ html[data-theme="dark"] .about-chips span {
   background-size: cover !important;
   background-repeat: no-repeat !important;
 }
-/* canvas-nest 1.0.0 的画布不拦截鼠标事件 */
-body > canvas:not(#sakura-canvas):not(.fireworks) {
-  pointer-events: none;
-}
 #footer > * {
   color: var(--footer-text);
   font-weight: 600;
