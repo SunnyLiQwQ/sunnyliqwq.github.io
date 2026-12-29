@@ -42,4 +42,4 @@
 - [关于我](https://sunnyliqwq.github.io/about/)
 - 欢迎阅读和分享本站文章；如需转载请注明来源于 SunnyLiQwQ 的个人博客。
 
-愿你眼里有光，心中有海 ✨
+飞萤扑火，向死而生
