@@ -113,7 +113,7 @@
     var player = new APlayer({
       container: container,
       fixed: true,
-      mini: false,
+      mini: true,
       autoplay: false,
       loop: 'all',
       order: 'random',
@@ -126,10 +126,6 @@
       storageName: 'sunny-aplayer-setting',
       audio: AUDIO_LIST
     })
-
-    // APlayer 固定模式在 mini:false 时默认隐藏信息区，这里显式展开为完整播放器条
-    var info = container.querySelector('.aplayer-info')
-    if (info) info.style.display = 'block'
 
     if (player.list.audios.length === 0) {
       container.classList.add('aplayer-empty')
