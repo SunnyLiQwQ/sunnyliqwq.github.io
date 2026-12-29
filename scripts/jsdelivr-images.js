@@ -3,11 +3,18 @@
 const fs = require('fs');
 const path = require('path');
 
-// Serve repository images through jsDelivr instead of GitHub Pages.
-// Use the canonical jsDelivr endpoint: gcore can keep serving a stale cached
-// cover.jpg after a unified filename has been overwritten with a new image.
+// Serve repository images through jsDelivr's gcore endpoint.
+// cdn.jsdelivr.net / fastly.jsdelivr.net redirect GitHub image files to
+// raw.githubusercontent.com, which is slow or blocked on many networks.
+// gcore serves images directly, but its @main cache can keep an old image when
+// a same-named cover is overwritten. Pin to an immutable commit that jsDelivr
+// has already indexed so every URL resolves to the intended image.
+//
+// IMPORTANT: after replacing any image, update CDN_REF to the pushed commit
+// that contains the new image (and confirm gcore can serve that commit).
+const CDN_REF = '7d0db0cbf3766fa47a80580e5db90411e24563bd';
 const CDN_BASE =
-  'https://cdn.jsdelivr.net/gh/SunnyLiQwQ/sunnyliqwq.github.io@main/source';
+  `https://gcore.jsdelivr.net/gh/SunnyLiQwQ/sunnyliqwq.github.io@${CDN_REF}/source`;
 
 // jsDelivr rejects single GitHub files larger than 20 MB; keep those on GitHub Pages.
 const MAX_CDN_FILE_BYTES = 20 * 1000 * 1000;
