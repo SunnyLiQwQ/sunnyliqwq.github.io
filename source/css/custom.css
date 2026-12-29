@@ -744,7 +744,7 @@ html[data-theme="dark"] .about-chips span {
   color: #d7e4ff;
 }
 
-/* ---------- 9. 页脚：firefly.png 暗色背景（日/夜统一） ---------- */
+/* ---------- 9. 页脚：firefly.jpg 暗色背景（日/夜统一） ---------- */
 #footer {
   --footer-bg: #050a18;
   --footer-text: #dbe6ff;
@@ -758,7 +758,7 @@ html[data-theme="dark"] .about-chips span {
   background-color: var(--footer-bg) !important;
   background-image:
     linear-gradient(180deg, rgba(2, 6, 18, 0.46) 0%, rgba(2, 6, 18, 0.32) 55%, rgba(2, 6, 18, 0.42) 100%),
-    url("/img/footer/firefly.png") !important;
+    url("/img/footer/firefly.jpg") !important;
   background-position: center !important;
   background-size: cover !important;
   background-repeat: no-repeat !important;
@@ -772,6 +772,10 @@ html[data-theme="dark"] .about-chips span {
   height: 1px;
   background: linear-gradient(90deg, transparent, var(--footer-shine), transparent);
   transform: translateX(-50%);
+}
+/* canvas-nest 1.0.0 的画布不拦截鼠标事件 */
+body > canvas:not(#sakura-canvas):not(.fireworks) {
+  pointer-events: none;
 }
 #footer > * {
   color: var(--footer-text);
