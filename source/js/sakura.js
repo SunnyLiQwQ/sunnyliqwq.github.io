@@ -12,7 +12,7 @@ SakuraList.prototype.get = function (i) { return this.list[i]; }
 SakuraList.prototype.size = function () { return this.list.length; }
 function getRandom(option) {
     var ret, random; switch (option) {
-        case 'x': ret = Math.random() * window.innerWidth; break; case 'y': ret = Math.random() * window.innerHeight; break; case 's': ret = Math.random(); break; case 'r': ret = Math.random() * 6; break; case 'fnx': random = -0.5 + Math.random() * 1; ret = function (x, y) { return x + (0.5 * random - 1.7) * 0.8; }; break; case 'fny': random = (1.5 + Math.random() * 0.7) * 0.8
+        case 'x': ret = Math.random() * window.innerWidth; break; case 'y': ret = Math.random() * window.innerHeight; break; case 's': ret = Math.random(); break; case 'r': ret = Math.random() * 6; break; case 'fnx': random = -0.5 + Math.random() * 1; ret = function (x, y) { return x + (0.5 * random - 1.7) * 0.64; }; break; case 'fny': random = (1.5 + Math.random() * 0.7) * 0.64
             ret = function (x, y) { return y + random; }; break; case 'fnr': random = Math.random() * 0.03; ret = function (r) { return r + random; }; break;
     }
     return ret;
