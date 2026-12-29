@@ -31,6 +31,9 @@ code_blocks:
 
 # ---------- 社交链接 ----------
 social:
+  fab fa-github: https://github.com/SunnyLiQwQ || GitHub || '#6f84b3'
+  fab fa-bilibili: https://space.bilibili.com/2078957412 || Bilibili || '#fb7299'
+  fab fa-zhihu: https://www.zhihu.com/people/sunnyli1106 || 知乎 || '#4d9cf5'
   fas fa-rss: /atom.xml || RSS || '#f08aa8'
 
 # ---------- 头像与图片 ----------
