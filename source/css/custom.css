@@ -870,3 +870,19 @@ canvas#sakura-canvas {
     animation: none !important;
   }
 }
+
+/* ---------- 12. 知乎官方 favicon 社交图标 ---------- */
+/* 来源：https://static.zhihu.com/heifetz/favicon.ico（官方 32×32 图标） */
+.social-icon i.zhihu-favicon {
+  display: inline-block;
+  width: 0.95em;
+  height: 0.95em;
+  background: url("/img/social/zhihu-favicon.png") center / contain no-repeat;
+  font-size: inherit;
+  font-style: normal;
+  line-height: 1;
+  vertical-align: -0.14em;
+}
+.social-icon i.zhihu-favicon::before {
+  content: none;
+}
