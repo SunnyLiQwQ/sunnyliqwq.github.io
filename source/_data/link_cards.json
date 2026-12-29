@@ -659,6 +659,16 @@
       "column": "物理题库",
       "image": "/images/zhihu/20260809-01/01.png",
       "zhihu_id": "2069458836839216537"
+    },
+    "20261229-01": {
+      "title": "多项式型数列求和问题",
+      "description": "以 a_n=n^2·2^n 为例，用错位相减、待定系数裂项、参数求导与生成函数四种方法求数列前 n 项和，并推广到一般形式。",
+      "path": "/posts/2026/12/29/20261229-01/",
+      "url": "https://sunnyliqwq.github.io/posts/2026/12/29/20261229-01/",
+      "date": "2026-12-29",
+      "column": "",
+      "image": "/images/zhihu/20261229-01/cover.jpg",
+      "zhihu_id": "2121261768207094842"
     }
   },
   "external": {
