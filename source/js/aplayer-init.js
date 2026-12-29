@@ -116,12 +116,14 @@
       mini: false,
       autoplay: false,
       loop: 'all',
-      order: 'list',
+      order: 'random',
       preload: 'none',
-      volume: 0.7,
+      volume: 0.5,
       theme: '#5b86e5',
+      lrcType: 0,
       listFolded: true,
       listMaxHeight: '260px',
+      storageName: 'sunny-aplayer-setting',
       audio: AUDIO_LIST
     })
 

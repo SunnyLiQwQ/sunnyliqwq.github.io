@@ -11,6 +11,11 @@
   border-radius: 8px 8px 0 0;
 }
 
+/* 默认无字幕：隐藏空歌词容器 */
+#sunny-aplayer .aplayer-lrc {
+  display: none !important;
+}
+
 /* 空歌单状态：显示提示文字，禁用无效的播放/切歌/进度条控件 */
 #sunny-aplayer.aplayer-empty .aplayer-pic {
   pointer-events: none;
