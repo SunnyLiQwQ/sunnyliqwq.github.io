@@ -231,10 +231,10 @@ wordcount:
   min2read: true
   total_wordcount: true
 
-# 不蒜子统计默认关闭，保持纯静态、零第三方追踪；想开启把下面三项改成 true
+# 不蒜子统计：开启站点总浏览量（侧栏“网站信息”显示本站总浏览量）
 busuanzi:
   site_uv: false
-  site_pv: false
+  site_pv: true
   page_pv: false
 
 math:
