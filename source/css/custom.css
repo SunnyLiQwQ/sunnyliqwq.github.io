@@ -98,6 +98,10 @@ html[data-theme="dark"] #web_bg {
 #page-header #nav .site-name {
   letter-spacing: 0.02em;
 }
+#page-header #nav .nav-site-title,
+#page-header #nav .site-name {
+  font-weight: 700;
+}
 #page-header.nav-fixed #nav {
   background: rgba(255, 255, 255, 0.82) !important;
   -webkit-backdrop-filter: blur(14px) saturate(160%);
@@ -142,9 +146,9 @@ html[data-theme="dark"] #page-header.nav-fixed #nav {
 }
 #page-header.full_page #site-subtitle {
   margin-top: 14px;
-  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: "LXGW WenKai", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   font-size: clamp(0.98rem, 1.5vw, 1.18rem);
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: 0.1em;
   color: rgba(255, 255, 255, 0.94);
   text-shadow: 0 2px 14px rgba(6, 18, 72, 0.4);
@@ -375,6 +379,15 @@ html[data-theme="dark"] #aside-content .card-tag-cloud a {
 #article-container {
   line-height: 1.95;
   font-size: 16px;
+}
+/* 文章内各级标题统一加粗 */
+#article-container h1,
+#article-container h2,
+#article-container h3,
+#article-container h4,
+#article-container h5,
+#article-container h6 {
+  font-weight: 700;
 }
 /* 正文调到 16px 后，公式保持原来的 18.15px 渲染尺寸与 KaTeX 字体 */
 .post-content .katex,
