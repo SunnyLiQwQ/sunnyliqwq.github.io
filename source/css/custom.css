@@ -505,6 +505,96 @@ html[data-theme="dark"] .container blockquote {
 .container figure.highlight table {
   border: none;
 }
+
+/* ---------- 日间模式：浅色代码块（夜间继续使用 ocean 深色主题） ---------- */
+html[data-theme="light"] {
+  --hl-color: #343b49;
+  --hl-bg: #f7f9fc;
+  --hltools-bg: #e9eef7;
+  --hltools-color: #556178;
+  --hlnumber-bg: #f7f9fc;
+  --hlnumber-color: rgba(85, 97, 120, 0.55);
+  --hlscrollbar-bg: #c9d5e6;
+  --hlexpand-bg: linear-gradient(180deg, rgba(247, 249, 252, 0.6), rgba(247, 249, 252, 0.92));
+}
+html[data-theme="light"] .container figure.highlight {
+  border: 1px solid #dce6f3;
+  box-shadow: 0 10px 24px rgba(17, 32, 82, 0.09);
+}
+html[data-theme="light"] .container figure.highlight pre .deletion {
+  color: #a626a4;
+}
+html[data-theme="light"] .container figure.highlight pre .addition {
+  color: #116329;
+}
+html[data-theme="light"] .container figure.highlight pre .meta {
+  color: #7c3aed;
+}
+html[data-theme="light"] .container figure.highlight pre .comment {
+  color: #697586;
+}
+html[data-theme="light"] .container figure.highlight pre .variable,
+html[data-theme="light"] .container figure.highlight pre .attribute,
+html[data-theme="light"] .container figure.highlight pre .regexp,
+html[data-theme="light"] .container figure.highlight pre .ruby .constant,
+html[data-theme="light"] .container figure.highlight pre .xml .tag .title,
+html[data-theme="light"] .container figure.highlight pre .xml .pi,
+html[data-theme="light"] .container figure.highlight pre .xml .doctype,
+html[data-theme="light"] .container figure.highlight pre .html .doctype,
+html[data-theme="light"] .container figure.highlight pre .css .id,
+html[data-theme="light"] .container figure.highlight pre .tag .name,
+html[data-theme="light"] .container figure.highlight pre .css .class,
+html[data-theme="light"] .container figure.highlight pre .css .pseudo {
+  color: #c7364a;
+}
+html[data-theme="light"] .container figure.highlight pre .tag {
+  color: #0b7285;
+}
+html[data-theme="light"] .container figure.highlight pre .number,
+html[data-theme="light"] .container figure.highlight pre .preprocessor,
+html[data-theme="light"] .container figure.highlight pre .literal,
+html[data-theme="light"] .container figure.highlight pre .params,
+html[data-theme="light"] .container figure.highlight pre .constant,
+html[data-theme="light"] .container figure.highlight pre .command {
+  color: #a85b1c;
+}
+html[data-theme="light"] .container figure.highlight pre .built_in {
+  color: #8c6200;
+}
+html[data-theme="light"] .container figure.highlight pre .ruby .class .title,
+html[data-theme="light"] .container figure.highlight pre .css .rules .attribute,
+html[data-theme="light"] .container figure.highlight pre .string,
+html[data-theme="light"] .container figure.highlight pre .value,
+html[data-theme="light"] .container figure.highlight pre .inheritance,
+html[data-theme="light"] .container figure.highlight pre .header,
+html[data-theme="light"] .container figure.highlight pre .ruby .symbol,
+html[data-theme="light"] .container figure.highlight pre .xml .cdata,
+html[data-theme="light"] .container figure.highlight pre .special,
+html[data-theme="light"] .container figure.highlight pre .formula {
+  color: #1f7a4d;
+}
+html[data-theme="light"] .container figure.highlight pre .keyword,
+html[data-theme="light"] .container figure.highlight pre .title,
+html[data-theme="light"] .container figure.highlight pre .css .hexcolor {
+  color: #0b7285;
+}
+html[data-theme="light"] .container figure.highlight pre .function,
+html[data-theme="light"] .container figure.highlight pre .python .decorator,
+html[data-theme="light"] .container figure.highlight pre .python .title,
+html[data-theme="light"] .container figure.highlight pre .ruby .function .title,
+html[data-theme="light"] .container figure.highlight pre .ruby .title .keyword,
+html[data-theme="light"] .container figure.highlight pre .perl .sub,
+html[data-theme="light"] .container figure.highlight pre .javascript .title,
+html[data-theme="light"] .container figure.highlight pre .coffeescript .title {
+  color: #2f62c9;
+}
+html[data-theme="light"] .container figure.highlight pre .tag .attr,
+html[data-theme="light"] .container figure.highlight pre .javascript .function {
+  color: #7c3aed;
+}
+html[data-theme="light"] .container figure.highlight .line.marked {
+  background-color: rgba(91, 134, 229, 0.12);
+}
 .container .note {
   border-radius: 12px;
   border-left-width: 4px;
