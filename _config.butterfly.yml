@@ -395,6 +395,8 @@ css_prefix: true
 # 在 <head> 注入自定义样式
 inject:
   head:
+    - <link rel="stylesheet" href="/vendor/lxgw-wenkai/lxgwwenkai-regular.css">
+    - <link rel="stylesheet" href="/vendor/lxgw-wenkai/lxgwwenkai-bold.css">
     - <link rel="stylesheet" href="/css/custom.css">
     - <link rel="stylesheet" href="/css/link-cards.css">
     - <link rel="stylesheet" href="/vendor/katex/katex.min.css">

@@ -345,6 +345,16 @@ html[data-theme="dark"] #aside-content .card-tag-cloud a {
 }
 
 /* ---------- 7. 文章正文排版 ---------- */
+/* 正文字体：霞鹜文楷（自托管），只作用于文章与页面正文 */
+.post-content,
+#article-container.container {
+  font-family: "LXGW WenKai", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif !important;
+}
+/* 代码块区域保持原有界面字体；代码本身仍由主题使用 Consolas 等宽字体 */
+.post-content figure.highlight,
+#article-container.container figure.highlight {
+  font-family: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
 #article-container {
   line-height: 1.95;
 }
