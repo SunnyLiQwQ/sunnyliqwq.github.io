@@ -395,18 +395,24 @@ css_prefix: true
 # 在 <head> 注入自定义样式
 inject:
   head:
+    # 预加载常用汉字分片，缩短 font-display: block 的文字等待时间
+    - <link rel="preload" as="font" type="font/woff2" crossorigin="anonymous" fetchpriority="high" href="/vendor/lxgw-wenkai/files/lxgw-wenkai.500.118.woff2">
+    - <link rel="preload" as="font" type="font/woff2" crossorigin="anonymous" fetchpriority="high" href="/vendor/lxgw-wenkai/files/lxgw-wenkai.500.119.woff2">
+    - <link rel="preload" as="font" type="font/woff2" crossorigin="anonymous" fetchpriority="high" href="/vendor/lxgw-wenkai/files/lxgwwenkai-bold-subset-118.woff2">
+    - <link rel="preload" as="font" type="font/woff2" crossorigin="anonymous" fetchpriority="high" href="/vendor/lxgw-wenkai/files/lxgwwenkai-bold-subset-119.woff2">
     - <link rel="stylesheet" href="/vendor/lxgw-wenkai/lxgwwenkai-regular.css">
     - <link rel="stylesheet" href="/vendor/lxgw-wenkai/lxgwwenkai-bold.css">
     - <link rel="stylesheet" href="/vendor/lxgw-wenkai/medium/500.css">
     - <link rel="stylesheet" href="/css/custom.css">
     - <link rel="stylesheet" href="/css/link-cards.css">
+    # KaTeX 与 APlayer 样式保持同步加载，优先于非关键脚本，避免公式或播放器失去样式
     - <link rel="stylesheet" href="/vendor/katex/katex.min.css">
     - <link rel="stylesheet" href="/vendor/aplayer/APlayer.min.css">
     - <link rel="stylesheet" href="/css/aplayer-custom.css">
   bottom:
-    - <script src="/js/sakura.js" defer></script>
-    - <script src="/vendor/aplayer/APlayer.min.js" defer></script>
-    - <script src="/js/aplayer-init.js" defer></script>
+    - <script src="/js/sakura.js" defer fetchpriority="low"></script>
+    - <script src="/vendor/aplayer/APlayer.min.js" defer fetchpriority="low"></script>
+    - <script src="/js/aplayer-init.js" defer fetchpriority="low"></script>
 
 CDN:
   internal_provider: local
