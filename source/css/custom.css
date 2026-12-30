@@ -168,6 +168,7 @@ html[data-theme="dark"] #page-header.nav-fixed #nav {
   text-shadow: 0 4px 18px rgba(7, 16, 56, 0.35);
 }
 #post-info .post-title {
+  font-family: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   font-weight: 700;
   letter-spacing: 0.01em;
   text-shadow: 0 6px 22px rgba(7, 16, 56, 0.35);
@@ -192,6 +193,7 @@ html[data-theme="light"] #aside-content .card-widget {
   transform: translateY(-4px);
 }
 #recent-posts .recent-post-item > .recent-post-info > .article-title {
+  font-family: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   font-weight: 700;
   letter-spacing: 0.01em;
 }
