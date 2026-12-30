@@ -366,6 +366,12 @@ html[data-theme="dark"] #aside-content .card-tag-cloud a {
 }
 #article-container {
   line-height: 1.95;
+  font-size: 16px;
+}
+/* 正文调到 16px 后，公式保持原来的 18.15px 渲染尺寸与 KaTeX 字体 */
+.post-content .katex,
+#article-container.container .katex {
+  font-size: 18.15px;
 }
 .container > p {
   line-height: 1.95;
