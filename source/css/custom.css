@@ -349,11 +349,20 @@ html[data-theme="dark"] #aside-content .card-tag-cloud a {
 .post-content,
 #article-container.container {
   font-family: "LXGW WenKai", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif !important;
+  font-weight: 500;
 }
 /* 代码块区域保持原有界面字体；代码本身仍由主题使用 Consolas 等宽字体 */
 .post-content figure.highlight,
 #article-container.container figure.highlight {
   font-family: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-weight: 400;
+}
+/* 行内代码与代码块文字保持原字重，不跟随正文加粗 */
+.post-content pre,
+.post-content code,
+#article-container.container pre,
+#article-container.container code {
+  font-weight: 400;
 }
 #article-container {
   line-height: 1.95;
