@@ -51,6 +51,10 @@ html[data-theme="dark"] {
   background: #bcdcff;
   color: #14265a;
 }
+/* 全站标准字重：霞鹜文楷 Medium 500，摘要、侧栏和作者简介等默认文字统一使用 500 */
+body {
+  font-weight: 500;
+}
 html[data-theme="dark"] ::selection {
   background: rgba(91, 134, 229, 0.6);
   color: #ffffff;
@@ -140,6 +144,7 @@ html[data-theme="dark"] #page-header.nav-fixed #nav {
   margin-top: 14px;
   font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   font-size: clamp(0.98rem, 1.5vw, 1.18rem);
+  font-weight: 400;
   letter-spacing: 0.1em;
   color: rgba(255, 255, 255, 0.94);
   text-shadow: 0 2px 14px rgba(6, 18, 72, 0.4);
