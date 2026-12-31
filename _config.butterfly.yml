@@ -133,7 +133,7 @@ footer:
   copyright:
     enable: true
     version: true
-  custom_text: '<a href="https://icp.gov.moe/20270888.html" target="_blank">萌ICP备20270888号</a><span class="footer-motto">飞萤扑火，向死而生</span>'
+  custom_text: '<a href="https://icp.gov.moe/20270888.html" target="_blank">萌ICP备20270888号</a><div class="footer-motto">飞萤扑火，向死而生</div>'
 
 # ---------- 侧栏 ----------
 aside:
@@ -403,7 +403,7 @@ inject:
     - <link rel="stylesheet" href="/vendor/lxgw-wenkai/lxgwwenkai-regular.css">
     - <link rel="stylesheet" href="/vendor/lxgw-wenkai/lxgwwenkai-bold.css">
     - <link rel="stylesheet" href="/vendor/lxgw-wenkai/medium/500.css">
-    - <link rel="stylesheet" href="/css/custom.css">
+    - <link rel="stylesheet" href="/css/custom.css?v=20270101">
     - <link rel="stylesheet" href="/css/link-cards.css">
     # KaTeX 与 APlayer 样式保持同步加载，优先于非关键脚本，避免公式或播放器失去样式
     - <link rel="stylesheet" href="/vendor/katex/katex.min.css">
