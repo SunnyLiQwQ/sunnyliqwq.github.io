@@ -133,7 +133,7 @@ footer:
   copyright:
     enable: true
     version: true
-  custom_text: '<a href="https://icp.gov.moe/20270888.html" target="_blank">萌ICP备20270888号</a><br><span class="footer-motto">飞萤扑火，向死而生</span>'
+  custom_text: '<a href="https://icp.gov.moe/20270888.html" target="_blank">萌ICP备20270888号</a><span class="footer-motto">飞萤扑火，向死而生</span>'
 
 # ---------- 侧栏 ----------
 aside:

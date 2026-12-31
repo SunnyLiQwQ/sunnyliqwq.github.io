@@ -913,10 +913,12 @@ html[data-theme="dark"] .about-chips span {
   opacity: 0.9;
 }
 #footer .footer_custom_text {
-  margin-top: 8px;
+  margin-top: 0;
   font-weight: 700;
 }
 #footer .footer_custom_text .footer-motto {
+  display: block;
+  margin-top: 10px;
   letter-spacing: 0.1em;
   opacity: 0.95;
 }
