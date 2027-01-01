@@ -95,16 +95,16 @@
       cover: "https://p1.music.126.net/csnVVhNVUdqQj92Bi-IILA==/109951174346828525.jpg"
     },
     {
-      name: "PRAGMATISM",
-      artist: "Laur",
-      url: "https://music.163.com/song/media/outer/url?id=1399840117.mp3",
-      cover: "https://p1.music.126.net/rR70wmNcne7mFYtl0_NglQ==/109951164459145520.jpg"
-    },
-    {
       name: "Arcahv",
       artist: "Feryquitous",
       url: "https://music.163.com/song/media/outer/url?id=1460660311.mp3",
       cover: "https://p1.music.126.net/SXzuf-vOziFMubj8PK-A2A==/109951165115456687.jpg"
+    },
+    {
+      name: "PRAGMATISM",
+      artist: "Laur",
+      url: "https://music.163.com/song/media/outer/url?id=1399840117.mp3",
+      cover: "https://p1.music.126.net/rR70wmNcne7mFYtl0_NglQ==/109951164459145520.jpg"
     },
     {
       name: "蘭",
