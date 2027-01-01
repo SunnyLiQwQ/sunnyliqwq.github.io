@@ -77,10 +77,10 @@
       cover: "https://p1.music.126.net/-YMPXNNla0SIwMKs9Ub-qg==/109951172244910133.jpg"
     },
     {
-      name: "PRAGMATISM",
-      artist: "Laur",
-      url: "https://music.163.com/song/media/outer/url?id=1399840117.mp3",
-      cover: "https://p1.music.126.net/rR70wmNcne7mFYtl0_NglQ==/109951164459145520.jpg"
+      name: "Inverted World",
+      artist: "ARForest",
+      url: "https://music.163.com/song/media/outer/url?id=2099631232.mp3",
+      cover: "https://p2.music.126.net/qxLTt0s1TlZKqALqeRbl-Q==/109951172767054067.jpg"
     },
     {
       name: "epitaxy",
@@ -99,6 +99,12 @@
       artist: "Feryquitous",
       url: "https://music.163.com/song/media/outer/url?id=34125473.mp3",
       cover: "https://p1.music.126.net/vpCO2pew3KR8ss3_Mv7pag==/109951169504224049.jpg"
+    },
+    {
+      name: "PRAGMATISM",
+      artist: "Laur",
+      url: "https://music.163.com/song/media/outer/url?id=1399840117.mp3",
+      cover: "https://p1.music.126.net/rR70wmNcne7mFYtl0_NglQ==/109951164459145520.jpg"
     }
   ]
 
