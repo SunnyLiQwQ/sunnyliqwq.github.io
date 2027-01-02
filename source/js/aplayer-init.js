@@ -89,6 +89,24 @@
       cover: "https://p1.music.126.net/3JdqA0L5yqolQ3RHFwJRUA==/109951169706800623.jpg"
     },
     {
+      name: "白庭",
+      artist: "くるぶっこちゃん",
+      url: "https://music.163.com/song/media/outer/url?id=2098067918.mp3",
+      cover: "https://p1.music.126.net/BUfdNEcSnvJ9S7QKR8PfWA==/109951169042256399.jpg"
+    },
+    {
+      name: "И00.",
+      artist: "Se-U-Ra",
+      url: "https://music.163.com/song/media/outer/url?id=2614414542.mp3",
+      cover: "https://p1.music.126.net/AMjnRbfCfTxAP22ZS8FufA==/109951169845839873.jpg"
+    },
+    {
+      name: "Loveless Dress",
+      artist: "かねこちはる",
+      url: "https://music.163.com/song/media/outer/url?id=2020852619.mp3",
+      cover: "https://p2.music.126.net/H_gTIhy5oAJ1yMvdxby4MA==/109951174567310097.jpg"
+    },
+    {
       name: "Message",
       artist: "くるぶっこちゃん / Phigros Official",
       url: "https://music.163.com/song/media/outer/url?id=3460954067.mp3",
