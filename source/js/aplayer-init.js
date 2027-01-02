@@ -119,6 +119,42 @@
       cover: "https://p1.music.126.net/SXzuf-vOziFMubj8PK-A2A==/109951165115456687.jpg"
     },
     {
+      name: "felys (final remix)",
+      artist: "onoken",
+      url: "https://music.163.com/song/media/outer/url?id=1481157280.mp3",
+      cover: "https://p2.music.126.net/3HytY2uLJoZvDb0M5lhoxg==/109951165778694718.jpg"
+    },
+    {
+      name: "クロートーと星の観測者",
+      artist: "しーけー",
+      url: "https://music.163.com/song/media/outer/url?id=1915007838.mp3",
+      cover: "https://p2.music.126.net/KfY1gsES5bpLG3w27X-pUw==/109951166978942970.jpg"
+    },
+    {
+      name: "Breach of Faith",
+      artist: "Supire / Eili",
+      url: "https://music.163.com/song/media/outer/url?id=2650443963.mp3",
+      cover: "https://p1.music.126.net/ugbyeDyLmCdfWJT4e9oMiA==/109951170191277689.jpg"
+    },
+    {
+      name: "Rise of the World",
+      artist: "cosMo@暴走P",
+      url: "https://music.163.com/song/media/outer/url?id=2075574559.mp3",
+      cover: "https://p2.music.126.net/q8kFAqI6KN1RbpiL_5v3Ww==/109951168860238617.jpg"
+    },
+    {
+      name: "彼方へ、名もなき海辺より",
+      artist: "打打だいず / 月乃",
+      url: "https://music.163.com/song/media/outer/url?id=2718327123.mp3",
+      cover: "https://p1.music.126.net/2xUJznHiiJSJ6vgHqVxnHw==/109951171347059044.jpg"
+    },
+    {
+      name: "躯樹の墓守",
+      artist: "庭師 / Aoi",
+      url: "https://music.163.com/song/media/outer/url?id=2110359751.mp3",
+      cover: "https://p2.music.126.net/jz0AxOuZbCleTTjZmkzmEw==/109951169187768213.jpg"
+    },
+    {
       name: "PRAGMATISM",
       artist: "Laur",
       url: "https://music.163.com/song/media/outer/url?id=1399840117.mp3",
